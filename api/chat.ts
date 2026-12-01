@@ -185,7 +185,7 @@ A Amplia Solutions é uma empresa portuguesa da Grande Lisboa que desenvolve sof
 
 Para além do desenvolvimento à medida, temos três produtos próprios:
 
-1. Responder Já (responderja.pt) — responde automaticamente a avaliações no Google, Booking e TripAdvisor com IA, no tom de voz do negócio. Para restaurantes, hotéis e negócios locais.
+1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Experimental (7 dias, grátis), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês + IVA. Para restaurantes, hotéis e negócios locais.
 
 2. Lia — agente de carreira com IA que optimiza CVs, encontra vagas compatíveis e prepara para entrevistas. Para quem procura emprego ou quer evoluir profissionalmente.
 
