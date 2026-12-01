@@ -30,7 +30,7 @@ export function AppRoutes() {
         element={
           <ProductComingSoonPage
             title="Responder Já"
-            description="Respostas às avaliações do Google, Booking e TripAdvisor com IA, no tom de voz do seu negócio."
+            description="Respostas com IA às avaliações do Google, do Booking, do Tripadvisor e de outras plataformas, no tom de voz do seu negócio. Nada é publicado sem a sua aprovação."
             imageUrl={PRODUCT_SCREENSHOTS.responderja}
             imageAlt="Ecrã do Responder Já com uma avaliação e a resposta sugerida pela IA"
             waitlistKey="responderja"

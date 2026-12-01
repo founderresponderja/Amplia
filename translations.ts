@@ -118,7 +118,7 @@ export const translations = {
         {
           block: 'Dúvidas específicas por produto',
           q: 'O Responder Já publica as respostas automaticamente sem eu ver?',
-          a: 'Não, se não quiser. Por omissão, a IA **sugere a resposta** e é você quem aprova antes de publicar. Pode ativar a publicação automática quando confiar no tom definido.'
+          a: 'Não. A IA **sugere a resposta** e nada é publicado sem a sua aprovação.'
         },
         {
           block: 'Dúvidas específicas por produto',
@@ -152,15 +152,15 @@ export const translations = {
           theme: 'blue',
           title: 'Reputação digital',
           appName: 'Responder Já',
-          appDescription: 'Responde às avaliações do Google, Booking e TripAdvisor com IA, no tom de voz do seu negócio. Aprove cada resposta antes de publicar e acompanhe a reputação num só painel.',
+          appDescription: 'Responde às avaliações com IA, no tom de voz do seu negócio. As do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Aprove cada resposta antes de publicar e acompanhe a reputação num só painel.',
           buttonText: 'Saber mais',
           url: '/produtos/responder-ja',
           pricingTitle: 'Planos',
           pricingPlans: [
-            { name: 'Plano Gratuito', price: '0€', period: '', features: ['Período de teste com funcionalidades essenciais'] },
-            { name: 'Plano Essencial', price: '19 €', period: '/mês + IVA', features: ['Automação base de respostas com IA'] },
-            { name: 'Plano Profissional', price: '49 €', period: '/mês + IVA', features: ['Mais volume e recursos avançados de reputação'] },
-            { name: 'Plano Agência', price: '149 €', period: '/mês + IVA', features: ['Gestão multi-negócio e operação escalável'] },
+            { name: 'Experimental', price: '0 €', period: '', features: ['7 dias, sem cartão', '10 respostas com IA'] },
+            { name: 'Plano Essencial', price: '19,99 €', period: '/mês + IVA', features: ['50 respostas com IA por mês', '1 negócio ligado ao Google', '1 utilizador'] },
+            { name: 'Plano Profissional', price: '49,99 €', period: '/mês + IVA', features: ['150 respostas com IA por mês', 'Análises avançadas', 'Suporte prioritário'] },
+            { name: 'Plano Agência', price: '149,99 €', period: '/mês + IVA', features: ['500 respostas com IA por mês', 'Até 5 clientes geridos', '5 utilizadores'] },
           ]
         },
         {
@@ -413,7 +413,7 @@ export const translations = {
         {
           block: 'Product-Specific Questions',
           q: 'Does Responder Já publish replies automatically without my review?',
-          a: 'Not unless you want it to. By default, AI **suggests the reply** and you approve it before publishing. You can enable auto-publishing when you trust the configured tone.'
+          a: 'No. The AI **suggests the reply** and nothing is posted without your approval.'
         },
         {
           block: 'Product-Specific Questions',
@@ -447,15 +447,15 @@ export const translations = {
           theme: 'blue',
           title: 'Online reputation',
           appName: 'Responder Já',
-          appDescription: 'Replies to Google, Booking and TripAdvisor reviews with AI, in your business’s tone of voice. Approve each reply before it goes live and follow your reputation in one dashboard.',
+          appDescription: 'Replies to reviews with AI, in your business’s tone of voice. Google reviews come in by themselves; reviews from Booking, Tripadvisor and other platforms are pasted into the app. Approve each reply before it goes live and follow your reputation in one dashboard.',
           buttonText: 'Learn more',
           url: '/produtos/responder-ja',
           pricingTitle: 'Plans',
           pricingPlans: [
-            { name: 'Free Plan', price: '€0', period: '', features: ['Free access with essential features'] },
-            { name: 'Essential Plan', price: '€19', period: '/month + VAT', features: ['Core AI response automation'] },
-            { name: 'Professional Plan', price: '€49', period: '/month + VAT', features: ['Higher volume and advanced reputation tools'] },
-            { name: 'Agency Plan', price: '€149', period: '/month + VAT', features: ['Multi-business management and scalable operation'] },
+            { name: 'Trial', price: '€0', period: '', features: ['7 days, no card', '10 AI replies'] },
+            { name: 'Essential Plan', price: '€19.99', period: '/month + VAT', features: ['50 AI replies a month', '1 business connected to Google', '1 user'] },
+            { name: 'Professional Plan', price: '€49.99', period: '/month + VAT', features: ['150 AI replies a month', 'Advanced analytics', 'Priority support'] },
+            { name: 'Agency Plan', price: '€149.99', period: '/month + VAT', features: ['500 AI replies a month', 'Up to 5 managed clients', '5 users'] },
           ]
         },
         {
@@ -708,7 +708,7 @@ export const translations = {
         {
           block: 'Dudas específicas por producto',
           q: '¿Responder Já publica respuestas automáticamente sin que yo las vea?',
-          a: 'No, si no quieres. Por defecto, la IA **sugiere la respuesta** y tú la apruebas antes de publicar. Puedes activar la publicación automática cuando confíes en el tono definido.'
+          a: 'No. La IA **sugiere la respuesta** y no se publica nada sin su aprobación.'
         },
         {
           block: 'Dudas específicas por producto',
@@ -742,15 +742,15 @@ export const translations = {
           theme: 'blue',
           title: 'Reputación digital',
           appName: 'Responder Já',
-          appDescription: 'Responde a las reseñas de Google, Booking y TripAdvisor con IA, con el tono de tu negocio. Aprueba cada respuesta antes de publicarla y sigue tu reputación en un solo panel.',
+          appDescription: 'Responde a las reseñas con IA, con el tono de su negocio. Las de Google llegan solas; las de Booking, Tripadvisor y otras plataformas se pegan en la app. Apruebe cada respuesta antes de publicarla y siga su reputación en un solo panel.',
           buttonText: 'Saber más',
           url: '/produtos/responder-ja',
           pricingTitle: 'Planes',
           pricingPlans: [
-            { name: 'Plan Gratuito', price: '0€', period: '', features: ['Período de prueba con funciones esenciales'] },
-            { name: 'Plan Esencial', price: '19 €', period: '/mes + IVA', features: ['Automatización base de respuestas con IA'] },
-            { name: 'Plan Profesional', price: '49 €', period: '/mes + IVA', features: ['Mayor volumen y herramientas avanzadas de reputación'] },
-            { name: 'Plan Agencia', price: '149 €', period: '/mes + IVA', features: ['Gestión multiempresa y operación escalable'] },
+            { name: 'Experimental', price: '0 €', period: '', features: ['7 días, sin tarjeta', '10 respuestas con IA'] },
+            { name: 'Plan Esencial', price: '19,99 €', period: '/mes + IVA', features: ['50 respuestas con IA al mes', '1 negocio conectado a Google', '1 usuario'] },
+            { name: 'Plan Profesional', price: '49,99 €', period: '/mes + IVA', features: ['150 respuestas con IA al mes', 'Análisis avanzados', 'Soporte prioritario'] },
+            { name: 'Plan Agencia', price: '149,99 €', period: '/mes + IVA', features: ['500 respuestas con IA al mes', 'Hasta 5 clientes gestionados', '5 usuarios'] },
           ]
         },
         {
