@@ -11,3 +11,4 @@
 | 2026-11-26 | partilha | 71% dos consumidores já usam IA nas compras; site e avaliações são onde confirmam (estudo Observatório IPAM, via ECO) | https://www.linkedin.com/feed/update/urn:li:share:7531713814577192960/ |
 | 2026-11-30 | partilha | Só ~8% das PME usam IA de forma estruturada; começar por um piloto com regras (Barómetro HeraPrime, via Business-IT) | https://www.linkedin.com/feed/update/urn:li:share:7533163362818535424/ |
 | 2026-12-01 | partilha | Alerta do SIS sobre ciberataques automatizados com IA; 3 passos de proteção para PME (via Executive Digest) | https://www.linkedin.com/feed/update/urn:li:share:7533525699509538817/ |
+| 2026-12-02 | imagem | Quantas subscrições paga a sua empresa? 3 passos para rever despesas recorrentes (pergunta à comunidade; subscrições) | https://www.linkedin.com/feed/update/urn:li:share:7533918230265069569/ |
