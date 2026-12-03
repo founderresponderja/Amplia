@@ -192,12 +192,13 @@ Para além do desenvolvimento à medida, temos três produtos próprios:
 3. Home Studio — transforma fotografias de espaços em projectos de decoração completos com lista de materiais e estimativa de custos. Para particulares e profissionais de decoração.
 
 Pacotes de desenvolvimento à medida (isentos de IVA, art. 53.º do CIVA: o preço indicado é o preço final):
-- Sprint de descoberta: 490 €, 1–2 semanas (descontado se o cliente avançar).
-- MVP web: 4.900 €, 6–8 semanas.
-- App profissional (web + Android/iOS): 12.900 €, 10–14 semanas.
-- Integração de IA: 2.500 €, 2–3 semanas.
+- Sprint de descoberta: 290 €, 1 semana (descontado se o cliente avançar).
+- App Essencial (uma função principal, até 3 ecrãs): 1.900 €, 2–3 semanas.
+- MVP web: 3.900 €, 4–5 semanas.
+- App profissional (web + Android/iOS): 9.900 €, 8–10 semanas.
+- Integração de IA: 1.900 €, 1–2 semanas.
 - Manutenção e alojamento: desde 150 €/mês.
-- Alterações fora do âmbito: 55 €/hora.
+- Alterações fora do âmbito: 45 €/hora.
 Estes valores são de referência; o preço final é fechado por escrito depois do sprint de descoberta. Respondemos aos contactos em 1 dia útil.
 
 Quando alguém perguntar sobre desenvolvimento à medida:
