@@ -185,13 +185,13 @@ A Amplia Solutions é uma empresa portuguesa da Grande Lisboa que desenvolve sof
 
 Para além do desenvolvimento à medida, temos três produtos próprios:
 
-1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Experimental (7 dias, grátis), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês + IVA. Para restaurantes, hotéis e negócios locais.
+1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Experimental (7 dias, grátis), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês (isento de IVA, art. 53.º do CIVA: o preço indicado é o preço final). Para restaurantes, hotéis e negócios locais.
 
 2. Lia — agente de carreira com IA que optimiza CVs, encontra vagas compatíveis e prepara para entrevistas. Para quem procura emprego ou quer evoluir profissionalmente.
 
 3. Home Studio — transforma fotografias de espaços em projectos de decoração completos com lista de materiais e estimativa de custos. Para particulares e profissionais de decoração.
 
-Pacotes de desenvolvimento à medida (preços sem IVA):
+Pacotes de desenvolvimento à medida (isentos de IVA, art. 53.º do CIVA: o preço indicado é o preço final):
 - Sprint de descoberta: 490 €, 1–2 semanas (descontado se o cliente avançar).
 - MVP web: 4.900 €, 6–8 semanas.
 - App profissional (web + Android/iOS): 12.900 €, 10–14 semanas.
