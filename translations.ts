@@ -3,7 +3,7 @@ export const translations = {
   pt: {
     seo: {
       title: 'Desenvolvimento de apps à medida para empresas | Amplia Solutions',
-      description: 'Apps web e móveis à medida para pequenas empresas, em semanas e a preço fechado, com inteligência artificial integrada. Pacotes a partir de 4.900 €.',
+      description: 'Apps web e móveis à medida para pequenas empresas, em semanas e a preço fechado, com inteligência artificial integrada. Pacotes a partir de 1.900 €.',
       keywords: 'apps à medida, desenvolvimento de aplicações, criar app para empresa, app para restaurante, app de marcações, inteligência artificial para PME, Lisboa'
     },
     nav: { home: 'Início', about: 'Sobre', packages: 'Pacotes', services: 'Portfólio', faq: 'FAQ', contact: 'Contacto', button: 'Fale Connosco' },
@@ -14,7 +14,7 @@ export const translations = {
       description: 'Do primeiro esboço à app nas mãos dos seus clientes, a preço fechado. Com inteligência artificial integrada.',
       ctaPrimary: 'Marcar conversa de 20 minutos',
       ctaSecondary: 'Ver pacotes e preços',
-      features: ['Preço fechado', 'Entrega em 6–8 semanas', 'IA integrada'],
+      features: ['Preço fechado', 'Entrega desde 2 semanas', 'IA integrada'],
       videoLabel: 'Vídeo de apresentação da Amplia Solutions'
     },
     packages: {
@@ -22,12 +22,13 @@ export const translations = {
       mainTitle: 'Sabe quanto custa antes de começar',
       popular: 'Mais escolhido',
       cta: 'Marcar conversa de 20 minutos',
-      note: 'Preços sem IVA. Alterações fora do âmbito acordado: 55 €/hora.',
+      note: 'Preços sem IVA. Alterações fora do âmbito acordado: 45 €/hora.',
       items: [
-        { name: 'Sprint de descoberta', description: 'Reunião de levantamento, protótipo clicável e orçamento fechado.', duration: '1–2 semanas', price: '490 €', priceNote: 'descontado se avançar' },
-        { name: 'MVP web', description: 'App web com login, base de dados, painel de gestão e até 5 ecrãs principais.', duration: '6–8 semanas', price: '4.900 €', priceNote: '', popular: true },
-        { name: 'App profissional', description: 'Web + Android/iOS, pagamentos, notificações e painel de administração.', duration: '10–14 semanas', price: '12.900 €', priceNote: '' },
-        { name: 'Integração de IA', description: 'Assistente, respostas automáticas ou leitura de documentos ligada aos seus sistemas.', duration: '2–3 semanas', price: '2.500 €', priceNote: '' },
+        { name: 'Sprint de descoberta', description: 'Reunião de levantamento, protótipo clicável e orçamento fechado.', duration: '1 semana', price: '290 €', priceNote: 'descontado se avançar' },
+        { name: 'App Essencial', description: 'App com uma função principal (marcações, catálogo ou formulário interno) e até 3 ecrãs.', duration: '2–3 semanas', price: '1.900 €', priceNote: '' },
+        { name: 'MVP web', description: 'App web com login, base de dados, painel de gestão e até 5 ecrãs principais.', duration: '4–5 semanas', price: '3.900 €', priceNote: '', popular: true },
+        { name: 'App profissional', description: 'Web + Android/iOS, pagamentos, notificações e painel de administração.', duration: '8–10 semanas', price: '9.900 €', priceNote: '' },
+        { name: 'Integração de IA', description: 'Assistente, respostas automáticas ou leitura de documentos ligada aos seus sistemas.', duration: '1–2 semanas', price: '1.900 €', priceNote: '' },
         { name: 'Avrio · Diagnóstico de acessibilidade', description: 'Revisão de 5 páginas do seu site, relatório em linguagem simples e declaração de acessibilidade, como pede o Ato Europeu da Acessibilidade.', duration: '5 dias úteis', price: '290 €', priceNote: '' },
         { name: 'Avrio · Auditoria de acessibilidade', description: 'Até 10 páginas e o percurso de compra, segundo as regras WCAG 2.2 AA, com a lista de correções por prioridade.', duration: '2 semanas', price: '790 €', priceNote: 'descontado se corrigirmos' },
         { name: 'Manutenção e alojamento', description: 'Alojamento, cópias de segurança, atualizações e pequenas evoluções.', duration: 'Mensal', price: 'desde 150 €', priceNote: 'por mês' }
@@ -298,7 +299,7 @@ export const translations = {
   en: {
     seo: {
       title: 'Custom app development for businesses | Amplia Solutions',
-      description: 'Custom web and mobile apps for small businesses, in weeks and at a fixed price, with built-in artificial intelligence. Packages from €4,900.',
+      description: 'Custom web and mobile apps for small businesses, in weeks and at a fixed price, with built-in artificial intelligence. Packages from €1,900.',
       keywords: 'custom apps, app development, build an app for my business, restaurant app, booking app, AI for small business, Lisbon, Portugal'
     },
     nav: { home: 'Home', about: 'About', packages: 'Packages', services: 'Portfolio', faq: 'FAQ', contact: 'Contact', button: 'Get in Touch' },
@@ -309,7 +310,7 @@ export const translations = {
       description: 'From the first sketch to the app in your customers\' hands, at a fixed price. With built-in artificial intelligence.',
       ctaPrimary: 'Book a 20-minute call',
       ctaSecondary: 'See packages and prices',
-      features: ['Fixed price', 'Delivered in 6–8 weeks', 'Built-in AI'],
+      features: ['Fixed price', 'Delivered from 2 weeks', 'Built-in AI'],
       videoLabel: 'Amplia Solutions presentation video'
     },
     packages: {
@@ -317,12 +318,13 @@ export const translations = {
       mainTitle: 'Know the cost before you start',
       popular: 'Most chosen',
       cta: 'Book a 20-minute call',
-      note: 'Prices exclude VAT. Changes outside the agreed scope: €55/hour.',
+      note: 'Prices exclude VAT. Changes outside the agreed scope: €45/hour.',
       items: [
-        { name: 'Discovery sprint', description: 'Requirements meeting, clickable prototype and a fixed quote.', duration: '1–2 weeks', price: '€490', priceNote: 'deducted if you go ahead' },
-        { name: 'Web MVP', description: 'Web app with login, database, admin dashboard and up to 5 main screens.', duration: '6–8 weeks', price: '€4,900', priceNote: '', popular: true },
-        { name: 'Professional app', description: 'Web + Android/iOS, payments, notifications and admin dashboard.', duration: '10–14 weeks', price: '€12,900', priceNote: '' },
-        { name: 'AI integration', description: 'Assistant, automatic replies or document reading connected to your systems.', duration: '2–3 weeks', price: '€2,500', priceNote: '' },
+        { name: 'Discovery sprint', description: 'Requirements meeting, clickable prototype and a fixed quote.', duration: '1 week', price: '€290', priceNote: 'deducted if you go ahead' },
+        { name: 'Essential app', description: 'An app with one main function (bookings, catalogue or internal form) and up to 3 screens.', duration: '2–3 weeks', price: '€1,900', priceNote: '' },
+        { name: 'Web MVP', description: 'Web app with login, database, admin dashboard and up to 5 main screens.', duration: '4–5 weeks', price: '€3,900', priceNote: '', popular: true },
+        { name: 'Professional app', description: 'Web + Android/iOS, payments, notifications and admin dashboard.', duration: '8–10 weeks', price: '€9,900', priceNote: '' },
+        { name: 'AI integration', description: 'Assistant, automatic replies or document reading connected to your systems.', duration: '1–2 weeks', price: '€1,900', priceNote: '' },
         { name: 'Avrio · Accessibility check', description: 'Review of 5 pages of your website, a plain-language report and an accessibility statement, as required by the European Accessibility Act.', duration: '5 working days', price: '€290', priceNote: '' },
         { name: 'Avrio · Accessibility audit', description: 'Up to 10 pages and the checkout journey, against WCAG 2.2 AA, with a prioritised list of fixes.', duration: '2 weeks', price: '€790', priceNote: 'deducted if we do the fixes' },
         { name: 'Maintenance and hosting', description: 'Hosting, backups, updates and small improvements.', duration: 'Monthly', price: 'from €150', priceNote: 'per month' }
@@ -593,7 +595,7 @@ export const translations = {
   es: {
     seo: {
       title: 'Desarrollo de apps a medida para empresas | Amplia Solutions',
-      description: 'Apps web y móviles a medida para pequeñas empresas, en semanas y a precio cerrado, con inteligencia artificial integrada. Paquetes desde 4.900 €.',
+      description: 'Apps web y móviles a medida para pequeñas empresas, en semanas y a precio cerrado, con inteligencia artificial integrada. Paquetes desde 1.900 €.',
       keywords: 'apps a medida, desarrollo de aplicaciones, crear app para empresa, app para restaurante, app de reservas, inteligencia artificial para pymes'
     },
     nav: { home: 'Inicio', about: 'Sobre nosotros', packages: 'Paquetes', services: 'Portfolio', faq: 'FAQ', contact: 'Contacto', button: 'Contáctenos' },
@@ -604,7 +606,7 @@ export const translations = {
       description: 'Del primer boceto a la app en manos de sus clientes, a precio cerrado. Con inteligencia artificial integrada.',
       ctaPrimary: 'Reservar llamada de 20 minutos',
       ctaSecondary: 'Ver paquetes y precios',
-      features: ['Precio cerrado', 'Entrega en 6–8 semanas', 'IA integrada'],
+      features: ['Precio cerrado', 'Entrega desde 2 semanas', 'IA integrada'],
       videoLabel: 'Vídeo de presentación de Amplia Solutions'
     },
     packages: {
@@ -612,12 +614,13 @@ export const translations = {
       mainTitle: 'Sepa cuánto cuesta antes de empezar',
       popular: 'El más elegido',
       cta: 'Reservar llamada de 20 minutos',
-      note: 'Precios sin IVA. Cambios fuera del alcance acordado: 55 €/hora.',
+      note: 'Precios sin IVA. Cambios fuera del alcance acordado: 45 €/hora.',
       items: [
-        { name: 'Sprint de descubrimiento', description: 'Reunión de requisitos, prototipo clicable y presupuesto cerrado.', duration: '1–2 semanas', price: '490 €', priceNote: 'descontado si sigue adelante' },
-        { name: 'MVP web', description: 'App web con login, base de datos, panel de gestión y hasta 5 pantallas principales.', duration: '6–8 semanas', price: '4.900 €', priceNote: '', popular: true },
-        { name: 'App profesional', description: 'Web + Android/iOS, pagos, notificaciones y panel de administración.', duration: '10–14 semanas', price: '12.900 €', priceNote: '' },
-        { name: 'Integración de IA', description: 'Asistente, respuestas automáticas o lectura de documentos conectada a sus sistemas.', duration: '2–3 semanas', price: '2.500 €', priceNote: '' },
+        { name: 'Sprint de descubrimiento', description: 'Reunión de requisitos, prototipo clicable y presupuesto cerrado.', duration: '1 semana', price: '290 €', priceNote: 'descontado si sigue adelante' },
+        { name: 'App Esencial', description: 'App con una función principal (reservas, catálogo o formulario interno) y hasta 3 pantallas.', duration: '2–3 semanas', price: '1.900 €', priceNote: '' },
+        { name: 'MVP web', description: 'App web con login, base de datos, panel de gestión y hasta 5 pantallas principales.', duration: '4–5 semanas', price: '3.900 €', priceNote: '', popular: true },
+        { name: 'App profesional', description: 'Web + Android/iOS, pagos, notificaciones y panel de administración.', duration: '8–10 semanas', price: '9.900 €', priceNote: '' },
+        { name: 'Integración de IA', description: 'Asistente, respuestas automáticas o lectura de documentos conectada a sus sistemas.', duration: '1–2 semanas', price: '1.900 €', priceNote: '' },
         { name: 'Avrio · Diagnóstico de accesibilidad', description: 'Revisión de 5 páginas de tu web, informe en lenguaje sencillo y declaración de accesibilidad, como exige la Ley Europea de Accesibilidad.', duration: '5 días hábiles', price: '290 €', priceNote: '' },
         { name: 'Avrio · Auditoría de accesibilidad', description: 'Hasta 10 páginas y el proceso de compra, según las pautas WCAG 2.2 AA, con la lista de correcciones por prioridad.', duration: '2 semanas', price: '790 €', priceNote: 'descontado si lo corregimos' },
         { name: 'Mantenimiento y alojamiento', description: 'Alojamiento, copias de seguridad, actualizaciones y pequeñas mejoras.', duration: 'Mensual', price: 'desde 150 €', priceNote: 'al mes' }
