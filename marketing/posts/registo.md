@@ -12,3 +12,4 @@
 | 2026-11-30 | partilha | Só ~8% das PME usam IA de forma estruturada; começar por um piloto com regras (Barómetro HeraPrime, via Business-IT) | https://www.linkedin.com/feed/update/urn:li:share:7533163362818535424/ |
 | 2026-12-01 | partilha | Alerta do SIS sobre ciberataques automatizados com IA; 3 passos de proteção para PME (via Executive Digest) | https://www.linkedin.com/feed/update/urn:li:share:7533525699509538817/ |
 | 2026-12-02 | imagem | Quantas subscrições paga a sua empresa? 3 passos para rever despesas recorrentes (pergunta à comunidade; subscrições) | https://www.linkedin.com/feed/update/urn:li:share:7533918230265069569/ |
+| 2026-12-03 | partilha | Geração Z escolhe emprego pelo salário, mas 7 em 10 aceitariam ganhar menos para progredir; plano de carreira como trunfo das PME no recrutamento (estudo Netsonda/Eurofirms, via Human Resources Portugal) | https://www.linkedin.com/feed/update/urn:li:share:7534250451144462336/ |
