@@ -22,7 +22,7 @@ export const translations = {
       mainTitle: 'Sabe quanto custa antes de começar',
       popular: 'Mais escolhido',
       cta: 'Marcar conversa de 20 minutos',
-      note: 'Preços sem IVA. Alterações fora do âmbito acordado: 55 €/hora.',
+      note: 'IVA não aplicável (art. 53.º do CIVA). Alterações fora do âmbito acordado: 55 €/hora.',
       items: [
         { name: 'Sprint de descoberta', description: 'Reunião de levantamento, protótipo clicável e orçamento fechado.', duration: '1–2 semanas', price: '490 €', priceNote: 'descontado se avançar' },
         { name: 'MVP web', description: 'App web com login, base de dados, painel de gestão e até 5 ecrãs principais.', duration: '6–8 semanas', price: '4.900 €', priceNote: '', popular: true },
@@ -158,9 +158,9 @@ export const translations = {
           pricingTitle: 'Planos',
           pricingPlans: [
             { name: 'Experimental', price: '0 €', period: '', features: ['7 dias, sem cartão', '10 respostas com IA'] },
-            { name: 'Plano Essencial', price: '19,99 €', period: '/mês + IVA', features: ['50 respostas com IA por mês', '1 negócio ligado ao Google', '1 utilizador'] },
-            { name: 'Plano Profissional', price: '49,99 €', period: '/mês + IVA', features: ['150 respostas com IA por mês', 'Análises avançadas', 'Suporte prioritário'] },
-            { name: 'Plano Agência', price: '149,99 €', period: '/mês + IVA', features: ['500 respostas com IA por mês', 'Até 5 clientes geridos', '5 utilizadores'] },
+            { name: 'Plano Essencial', price: '19,99 €', period: '/mês (isento de IVA)', features: ['50 respostas com IA por mês', '1 negócio ligado ao Google', '1 utilizador'] },
+            { name: 'Plano Profissional', price: '49,99 €', period: '/mês (isento de IVA)', features: ['150 respostas com IA por mês', 'Análises avançadas', 'Suporte prioritário'] },
+            { name: 'Plano Agência', price: '149,99 €', period: '/mês (isento de IVA)', features: ['500 respostas com IA por mês', 'Até 5 clientes geridos', '5 utilizadores'] },
           ]
         },
         {
@@ -212,10 +212,10 @@ export const translations = {
           url: '/produtos/avrio',
           pricingTitle: 'Pacotes',
           pricingPlans: [
-            { name: 'Diagnóstico', price: '290 €', period: '+ IVA', features: ['5 páginas, relatório e declaração'] },
-            { name: 'Auditoria', price: '790 €', period: '+ IVA', features: ['Até 10 páginas e o percurso de compra'] },
+            { name: 'Diagnóstico', price: '290 €', period: '(isento de IVA)', features: ['5 páginas, relatório e declaração'] },
+            { name: 'Auditoria', price: '790 €', period: '(isento de IVA)', features: ['Até 10 páginas e o percurso de compra'] },
             { name: 'Correção', price: 'Orçamento fechado', period: '', features: ['Feita pela Amplia a partir da auditoria'] },
-            { name: 'Acompanhamento', price: '39 €', period: '/mês + IVA', features: ['Verificação mensal e declaração atualizada'] },
+            { name: 'Acompanhamento', price: '39 €', period: '/mês (isento de IVA)', features: ['Verificação mensal e declaração atualizada'] },
           ]
         },
         {
@@ -317,7 +317,7 @@ export const translations = {
       mainTitle: 'Know the cost before you start',
       popular: 'Most chosen',
       cta: 'Book a 20-minute call',
-      note: 'Prices exclude VAT. Changes outside the agreed scope: €55/hour.',
+      note: 'VAT not applicable (art. 53 of the Portuguese VAT Code). Changes outside the agreed scope: €55/hour.',
       items: [
         { name: 'Discovery sprint', description: 'Requirements meeting, clickable prototype and a fixed quote.', duration: '1–2 weeks', price: '€490', priceNote: 'deducted if you go ahead' },
         { name: 'Web MVP', description: 'Web app with login, database, admin dashboard and up to 5 main screens.', duration: '6–8 weeks', price: '€4,900', priceNote: '', popular: true },
@@ -453,9 +453,9 @@ export const translations = {
           pricingTitle: 'Plans',
           pricingPlans: [
             { name: 'Trial', price: '€0', period: '', features: ['7 days, no card', '10 AI replies'] },
-            { name: 'Essential Plan', price: '€19.99', period: '/month + VAT', features: ['50 AI replies a month', '1 business connected to Google', '1 user'] },
-            { name: 'Professional Plan', price: '€49.99', period: '/month + VAT', features: ['150 AI replies a month', 'Advanced analytics', 'Priority support'] },
-            { name: 'Agency Plan', price: '€149.99', period: '/month + VAT', features: ['500 AI replies a month', 'Up to 5 managed clients', '5 users'] },
+            { name: 'Essential Plan', price: '€19.99', period: '/month (VAT exempt)', features: ['50 AI replies a month', '1 business connected to Google', '1 user'] },
+            { name: 'Professional Plan', price: '€49.99', period: '/month (VAT exempt)', features: ['150 AI replies a month', 'Advanced analytics', 'Priority support'] },
+            { name: 'Agency Plan', price: '€149.99', period: '/month (VAT exempt)', features: ['500 AI replies a month', 'Up to 5 managed clients', '5 users'] },
           ]
         },
         {
@@ -507,10 +507,10 @@ export const translations = {
           url: '/produtos/avrio',
           pricingTitle: 'Packages',
           pricingPlans: [
-            { name: 'Check', price: '€290', period: '+ VAT', features: ['5 pages, report and statement'] },
-            { name: 'Audit', price: '€790', period: '+ VAT', features: ['Up to 10 pages and the checkout'] },
+            { name: 'Check', price: '€290', period: '(VAT exempt)', features: ['5 pages, report and statement'] },
+            { name: 'Audit', price: '€790', period: '(VAT exempt)', features: ['Up to 10 pages and the checkout'] },
             { name: 'Fixes', price: 'Fixed quote', period: '', features: ['Done by Amplia from the audit'] },
-            { name: 'Monitoring', price: '€39', period: '/month + VAT', features: ['Monthly check and up-to-date statement'] },
+            { name: 'Monitoring', price: '€39', period: '/month (VAT exempt)', features: ['Monthly check and up-to-date statement'] },
           ]
         },
         {
@@ -612,7 +612,7 @@ export const translations = {
       mainTitle: 'Sepa cuánto cuesta antes de empezar',
       popular: 'El más elegido',
       cta: 'Reservar llamada de 20 minutos',
-      note: 'Precios sin IVA. Cambios fuera del alcance acordado: 55 €/hora.',
+      note: 'IVA no aplicable (art. 53.º del CIVA portugués). Cambios fuera del alcance acordado: 55 €/hora.',
       items: [
         { name: 'Sprint de descubrimiento', description: 'Reunión de requisitos, prototipo clicable y presupuesto cerrado.', duration: '1–2 semanas', price: '490 €', priceNote: 'descontado si sigue adelante' },
         { name: 'MVP web', description: 'App web con login, base de datos, panel de gestión y hasta 5 pantallas principales.', duration: '6–8 semanas', price: '4.900 €', priceNote: '', popular: true },
@@ -748,9 +748,9 @@ export const translations = {
           pricingTitle: 'Planes',
           pricingPlans: [
             { name: 'Experimental', price: '0 €', period: '', features: ['7 días, sin tarjeta', '10 respuestas con IA'] },
-            { name: 'Plan Esencial', price: '19,99 €', period: '/mes + IVA', features: ['50 respuestas con IA al mes', '1 negocio conectado a Google', '1 usuario'] },
-            { name: 'Plan Profesional', price: '49,99 €', period: '/mes + IVA', features: ['150 respuestas con IA al mes', 'Análisis avanzados', 'Soporte prioritario'] },
-            { name: 'Plan Agencia', price: '149,99 €', period: '/mes + IVA', features: ['500 respuestas con IA al mes', 'Hasta 5 clientes gestionados', '5 usuarios'] },
+            { name: 'Plan Esencial', price: '19,99 €', period: '/mes (exento de IVA)', features: ['50 respuestas con IA al mes', '1 negocio conectado a Google', '1 usuario'] },
+            { name: 'Plan Profesional', price: '49,99 €', period: '/mes (exento de IVA)', features: ['150 respuestas con IA al mes', 'Análisis avanzados', 'Soporte prioritario'] },
+            { name: 'Plan Agencia', price: '149,99 €', period: '/mes (exento de IVA)', features: ['500 respuestas con IA al mes', 'Hasta 5 clientes gestionados', '5 usuarios'] },
           ]
         },
         {
@@ -802,10 +802,10 @@ export const translations = {
           url: '/produtos/avrio',
           pricingTitle: 'Paquetes',
           pricingPlans: [
-            { name: 'Diagnóstico', price: '290 €', period: '+ IVA', features: ['5 páginas, informe y declaración'] },
-            { name: 'Auditoría', price: '790 €', period: '+ IVA', features: ['Hasta 10 páginas y el proceso de compra'] },
+            { name: 'Diagnóstico', price: '290 €', period: '(isento de IVA)', features: ['5 páginas, informe y declaración'] },
+            { name: 'Auditoría', price: '790 €', period: '(isento de IVA)', features: ['Hasta 10 páginas y el proceso de compra'] },
             { name: 'Corrección', price: 'Presupuesto cerrado', period: '', features: ['Hecha por Amplia a partir de la auditoría'] },
-            { name: 'Seguimiento', price: '39 €', period: '/mes + IVA', features: ['Revisión mensual y declaración actualizada'] },
+            { name: 'Seguimiento', price: '39 €', period: '/mes (exento de IVA)', features: ['Revisión mensual y declaración actualizada'] },
           ]
         },
         {

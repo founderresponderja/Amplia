@@ -100,10 +100,10 @@ export function AppRoutes() {
               es: { label: 'Pedir diagnóstico', hint: 'Indícanos la dirección de la web. Respondemos en 1 día hábil con el plazo y el precio.' },
             }}
             pricingPlans={[
-              { name: 'Diagnóstico', price: '290 €', period: '+ IVA', features: ['Revisão de 5 páginas', 'Relatório em linguagem simples', 'Declaração de acessibilidade', '5 dias úteis'] },
-              { name: 'Auditoria', price: '790 €', period: '+ IVA', features: ['Até 10 páginas e o percurso de compra', 'Regras WCAG 2.2 AA', 'Correções por prioridade', 'Descontada se corrigirmos'] },
+              { name: 'Diagnóstico', price: '290 €', period: '(isento de IVA)', features: ['Revisão de 5 páginas', 'Relatório em linguagem simples', 'Declaração de acessibilidade', '5 dias úteis'] },
+              { name: 'Auditoria', price: '790 €', period: '(isento de IVA)', features: ['Até 10 páginas e o percurso de compra', 'Regras WCAG 2.2 AA', 'Correções por prioridade', 'Descontada se corrigirmos'] },
               { name: 'Correção', price: 'Orçamento fechado', features: ['Feita pela Amplia a partir da auditoria'] },
-              { name: 'Acompanhamento', price: '39 €', period: '/mês + IVA', features: ['Verificação mensal', 'Declaração sempre atualizada'] },
+              { name: 'Acompanhamento', price: '39 €', period: '/mês (isento de IVA)', features: ['Verificação mensal', 'Declaração sempre atualizada'] },
             ]}
           />
         }
