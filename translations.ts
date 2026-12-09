@@ -15,7 +15,7 @@ export const translations = {
       ctaPrimary: 'Marcar conversa de 20 minutos',
       ctaSecondary: 'Ver pacotes e preços',
       features: ['Preço fechado', 'Entrega desde 2 semanas', 'IA integrada'],
-      videoLabel: 'Vídeo de apresentação da Amplia Solutions'
+      videoLabel: 'Vídeo de apresentação do Responder Já, uma app da Amplia Solutions'
     },
     packages: {
       sectionTitle: 'Pacotes e preços',
@@ -311,7 +311,7 @@ export const translations = {
       ctaPrimary: 'Book a 20-minute call',
       ctaSecondary: 'See packages and prices',
       features: ['Fixed price', 'Delivered from 2 weeks', 'Built-in AI'],
-      videoLabel: 'Amplia Solutions presentation video'
+      videoLabel: 'Responder Já presentation video, an Amplia Solutions app'
     },
     packages: {
       sectionTitle: 'Packages and prices',
@@ -607,7 +607,7 @@ export const translations = {
       ctaPrimary: 'Reservar llamada de 20 minutos',
       ctaSecondary: 'Ver paquetes y precios',
       features: ['Precio cerrado', 'Entrega desde 2 semanas', 'IA integrada'],
-      videoLabel: 'Vídeo de presentación de Amplia Solutions'
+      videoLabel: 'Vídeo de presentación de Responder Já, una app de Amplia Solutions'
     },
     packages: {
       sectionTitle: 'Paquetes y precios',
