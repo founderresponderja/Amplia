@@ -10,7 +10,7 @@ export const translations = {
     hero: {
       badge: 'Apps à medida para PME',
       titleLine1: 'Apps à medida.',
-      titleLine2: 'Em semanas, não em meses.',
+      titleLine2: 'Prontas a partir de 2 semanas.',
       description: 'Do primeiro esboço à app nas mãos dos seus clientes, a preço fechado. Com inteligência artificial integrada.',
       ctaPrimary: 'Marcar conversa de 20 minutos',
       ctaSecondary: 'Ver pacotes e preços',
@@ -49,12 +49,12 @@ export const translations = {
       mainTitle: 'Apps feitas à medida do seu negócio',
       description1: 'A Amplia Solutions cria aplicações web e móveis para pequenas empresas que precisam de uma ferramenta própria e não encontram um software genérico que sirva.',
       description2: 'A Amplia é um estúdio de desenvolvimento fundado por Luís Pedrosa. Trabalhamos com desenvolvimento assistido por inteligência artificial e reaproveitamos componentes já testados nos nossos próprios produtos, o que nos permite entregar mais depressa e a preço fechado.',
-      description3: 'Acreditamos que a tecnologia deve trabalhar para as pessoas — não o contrário. Dizemos o que custa e quanto demora, e cumprimos.',
-      uniqueTitle: 'O que nos torna diferentes?',
+      description3: 'Antes de começar, dizemos o que custa e quanto demora. Depois cumprimos.',
+      uniqueTitle: 'Porquê a Amplia',
       uniquePoints: [
         { title: 'IA integrada', text: 'Usamos inteligência artificial para desenvolver mais depressa e para pôr IA útil dentro das apps que entregamos.' },
         { title: 'Preço fechado', text: 'Âmbito escrito, preço fechado e prazos claros. Sem faturas inesperadas.' },
-        { title: 'Foco no negócio', text: 'Começamos pelo problema do seu negócio, não pela tecnologia.' }
+        { title: 'Foco no negócio', text: 'A primeira conversa é sobre o seu negócio. A tecnologia escolhe-se depois.' }
       ]
     },
     faq: {
@@ -109,7 +109,7 @@ export const translations = {
         {
           block: 'Privacidade e segurança',
           q: 'Os meus dados estão seguros?',
-          a: 'Sim. Todos os dados são encriptados e os nossos servidores cumprem as normas RGPD/GDPR. Não partilhamos os seus dados com terceiros para fins comerciais.'
+          a: 'Tratamos os seus dados de acordo com o RGPD: usamos só o necessário para prestar o serviço e não os vendemos nem partilhamos para fins comerciais. A ligação ao site é encriptada (HTTPS). Os pormenores estão na Política de Privacidade.'
         },
         {
           block: 'Privacidade e segurança',
@@ -129,7 +129,7 @@ export const translations = {
         {
           block: 'Dúvidas específicas por produto',
           q: 'O Home Studio funciona com qualquer tipo de espaço?',
-          a: 'Funciona com qualquer espaço interior — sala, quarto, cozinha, escritório ou espaço comercial. Basta **tirar uma fotografia com o telemóvel** e a IA faz o resto.'
+          a: 'Funciona em qualquer divisão interior: sala, quarto, cozinha, escritório ou loja. Basta **tirar uma fotografia com o telemóvel** e escolher um estilo.'
         },
         {
           block: 'Suporte e contacto',
@@ -238,14 +238,14 @@ export const translations = {
       sectionTitle: 'Quem Somos',
       nameLabel: 'Fundador',
       quote:
-        'Construímos o que ainda não existe para resolver o que já incomoda há demasiado tempo. Porque os melhores produtos nascem da frustração, não da inspiração.'
+        'Construímos o que ainda não existe para resolver o que já incomoda há demasiado tempo.'
     },
     contact: {
       sectionTitle: 'Contacto',
       mainTitlePrefix: 'Vamos ',
       mainTitleHighlight: 'Ampliar',
       mainTitleSuffix: ' o seu Negócio',
-      description: 'Conte-nos o que precisa. Respondo pessoalmente em 1 dia útil, com uma primeira ideia de prazo e preço.',
+      description: 'Conte-nos o que precisa. O Luís responde pessoalmente em 1 dia útil, com uma primeira ideia de prazo e preço.',
       formTitle: 'Envie-nos uma Mensagem',
       labels: {
         name: 'Nome',
@@ -266,7 +266,7 @@ export const translations = {
         name: 'Nome',
         company: 'Sua empresa',
         email: 'Email',
-        message: 'Descreva o seu projeto ou desafio...'
+        message: 'Ex.: preciso de uma app de marcações para a minha clínica'
       },
       button: {
         idle: 'Enviar Mensagem',
@@ -281,12 +281,12 @@ export const translations = {
       cookies: 'Cookies',
       complaintsBook: 'Livro de Reclamações',
       footerTagline: 'Apps à medida para pequenas empresas.',
-      cookieTitle: 'Valorizamos a sua Privacidade',
+      cookieTitle: 'Cookies neste site',
       cookieText: 'Utilizamos cookies para melhorar a sua experiência e garantir o funcionamento técnico do site.',
       accept: 'Aceitar Todos',
       decline: 'Essenciais Apenas',
       privacyPolicyTitle: 'Política de Privacidade',
-      privacyPolicyText: 'Na Amplia Solutions, a proteção dos seus dados pessoais é uma prioridade absoluta. Em conformidade com o RGPD, informamos que os dados recolhidos através do nosso formulário de contacto são utilizados exclusivamente para processar o seu pedido de informação e são partilhados com terceiros apenas mediante consentimento explícito.',
+      privacyPolicyText: 'Os dados que envia pelo formulário de contacto servem apenas para responder ao seu pedido. Só os partilhamos com terceiros se der o seu consentimento expresso, como prevê o RGPD.',
       termsTitle: 'Termos e Condições',
       termsText: 'Ao utilizar o site da Amplia Solutions, concorda com os termos de utilização aqui descritos. O conteúdo deste site é propriedade intelectual da Amplia Solutions e está protegido por direitos de autor.'
     },
@@ -306,7 +306,7 @@ export const translations = {
     hero: {
       badge: 'Custom apps for small businesses',
       titleLine1: 'Custom apps.',
-      titleLine2: 'In weeks, not months.',
+      titleLine2: 'Ready from 2 weeks.',
       description: 'From the first sketch to the app in your customers\' hands, at a fixed price. With built-in artificial intelligence.',
       ctaPrimary: 'Book a 20-minute call',
       ctaSecondary: 'See packages and prices',
@@ -345,12 +345,12 @@ export const translations = {
       mainTitle: 'Apps built around your business',
       description1: 'Amplia Solutions builds web and mobile apps for small businesses that need a tool of their own and cannot find off-the-shelf software that fits.',
       description2: 'Amplia is a development studio founded by Luís Pedrosa. We use AI-assisted development and reuse components already tested in our own products, which lets us deliver faster and at a fixed price.',
-      description3: 'We believe technology should work for people — not the other way around. We tell you what it costs and how long it takes, and we deliver.',
-      uniqueTitle: 'What makes us different?',
+      description3: 'Before we start, we tell you what it costs and how long it takes. Then we deliver.',
+      uniqueTitle: 'Why Amplia',
       uniquePoints: [
         { title: 'Built-in AI', text: 'We use artificial intelligence to build faster and to put useful AI inside the apps we deliver.' },
         { title: 'Fixed price', text: 'Written scope, fixed price and clear deadlines. No unexpected invoices.' },
-        { title: 'Business first', text: 'We start from your business problem, not from the technology.' }
+        { title: 'Business first', text: 'The first conversation is about your business. The technology comes later.' }
       ]
     },
     faq: {
@@ -405,7 +405,7 @@ export const translations = {
         {
           block: 'Privacy and Security',
           q: 'Is my data secure?',
-          a: 'Yes. All data is encrypted, and our infrastructure follows GDPR standards. We do not share your data with third parties for commercial purposes.'
+          a: 'We handle your data under the GDPR: we use only what is needed to provide the service and we do not sell or share it for commercial purposes. The connection to the site is encrypted (HTTPS). Details are in the Privacy Policy.'
         },
         {
           block: 'Privacy and Security',
@@ -425,12 +425,12 @@ export const translations = {
         {
           block: 'Product-Specific Questions',
           q: 'Does Home Studio work with any type of space?',
-          a: 'It works with any indoor space, including living rooms, bedrooms, kitchens, offices, and commercial rooms. Just **take a photo with your phone** and the AI handles the rest.'
+          a: 'It works in any indoor room: living room, bedroom, kitchen, office or shop. Just **take a photo with your phone** and pick a style.'
         },
         {
           block: 'Support and Contact',
           q: 'How can I contact support?',
-          a: 'You can contact us through the **form on this page**. We reply in less than 24 business hours on business days. Professional and Agency plans include priority support.'
+          a: 'You can contact us through the **form on this page**. We reply within 1 business day. Professional and Agency plans include priority support.'
         },
         {
           block: 'Support and Contact',
@@ -534,14 +534,14 @@ export const translations = {
       sectionTitle: 'Who We Are',
       nameLabel: 'Fundador',
       quote:
-        "We build what doesn't exist yet to solve what has been frustrating for too long. Because the best products are born from frustration, not inspiration."
+        "We build what doesn't exist yet to solve what has been frustrating for too long."
     },
     contact: {
       sectionTitle: 'Contact',
       mainTitlePrefix: 'Let\'s ',
       mainTitleHighlight: 'Amplify',
       mainTitleSuffix: ' your Business',
-      description: 'Tell us what you need. I reply personally within 1 business day, with a first idea of timing and price.',
+      description: 'Tell us what you need. Luís replies personally within 1 business day, with a first idea of timing and price.',
       formTitle: 'Send us a Message',
       labels: {
         name: 'Name',
@@ -562,7 +562,7 @@ export const translations = {
         name: 'Name',
         company: 'Your company',
         email: 'Email',
-        message: 'Describe your project or challenge...'
+        message: 'E.g. I need a booking app for my clinic'
       },
       button: {
         idle: 'Send Message',
@@ -577,12 +577,12 @@ export const translations = {
       cookies: 'Cookies',
       complaintsBook: 'Livro de Reclamações',
       footerTagline: 'Custom apps for small businesses.',
-      cookieTitle: 'We Value your Privacy',
+      cookieTitle: 'Cookies on this site',
       cookieText: 'We use cookies to improve your experience and ensure the technical functioning of the site.',
       accept: 'Accept All',
       decline: 'Essentials Only',
       privacyPolicyTitle: 'Privacy Policy',
-      privacyPolicyText: 'At Amplia Solutions, protecting your personal data is an absolute priority. In compliance with GDPR, we inform you that the data collected through our contact form is used exclusively to process your inquiry.',
+      privacyPolicyText: 'The data you send through the contact form is used only to reply to your request. We only share it with third parties if you give your express consent, as the GDPR requires.',
       termsTitle: 'Terms and Conditions',
       termsText: 'By using the Amplia Solutions website, you agree to the terms of use described here. All content on this site is intellectual property of Amplia Solutions.'
     },
@@ -602,7 +602,7 @@ export const translations = {
     hero: {
       badge: 'Apps a medida para pymes',
       titleLine1: 'Apps a medida.',
-      titleLine2: 'En semanas, no en meses.',
+      titleLine2: 'Listas desde 2 semanas.',
       description: 'Del primer boceto a la app en manos de sus clientes, a precio cerrado. Con inteligencia artificial integrada.',
       ctaPrimary: 'Reservar llamada de 20 minutos',
       ctaSecondary: 'Ver paquetes y precios',
@@ -641,12 +641,12 @@ export const translations = {
       mainTitle: 'Apps hechas a la medida de su negocio',
       description1: 'Amplia Solutions crea aplicaciones web y móviles para pequeñas empresas que necesitan una herramienta propia y no encuentran un software genérico que les sirva.',
       description2: 'Amplia es un estudio de desarrollo fundado por Luís Pedrosa. Trabajamos con desarrollo asistido por inteligencia artificial y reutilizamos componentes ya probados en nuestros propios productos, lo que nos permite entregar más rápido y a precio cerrado.',
-      description3: 'Creemos que la tecnología debe trabajar para las personas, no al revés. Decimos lo que cuesta y cuánto tarda, y cumplimos.',
-      uniqueTitle: '¿Qué nos hace diferentes?',
+      description3: 'Antes de empezar, le decimos lo que cuesta y cuánto tarda. Después lo cumplimos.',
+      uniqueTitle: 'Por qué Amplia',
       uniquePoints: [
         { title: 'IA integrada', text: 'Usamos inteligencia artificial para desarrollar más rápido y para poner IA útil dentro de las apps que entregamos.' },
         { title: 'Precio cerrado', text: 'Alcance por escrito, precio cerrado y plazos claros. Sin facturas inesperadas.' },
-        { title: 'El negocio primero', text: 'Empezamos por el problema de su negocio, no por la tecnología.' }
+        { title: 'El negocio primero', text: 'La primera conversación es sobre su negocio. La tecnología se elige después.' }
       ]
     },
     faq: {
@@ -686,7 +686,7 @@ export const translations = {
         {
           block: 'Dudas sobre precios y pagos',
           q: '¿Qué métodos de pago aceptáis?',
-          a: 'Aceptamos tarjetas de crédito y débito. Los pagos se procesan de forma segura y los datos de tu tarjeta nunca se almacenan en nuestros servidores.'
+          a: 'Aceptamos tarjetas de crédito y débito. Los pagos se procesan de forma segura y los datos de su tarjeta nunca se almacenan en nuestros servidores.'
         },
         {
           block: 'Dudas sobre precios y pagos',
@@ -701,7 +701,7 @@ export const translations = {
         {
           block: 'Privacidad y seguridad',
           q: '¿Mis datos están seguros?',
-          a: 'Sí. Todos los datos están cifrados y nuestra infraestructura cumple las normas RGPD/GDPR. No compartimos tus datos con terceros para fines comerciales.'
+          a: 'Tratamos sus datos de acuerdo con el RGPD: usamos solo lo necesario para prestar el servicio y no los vendemos ni compartimos con fines comerciales. La conexión al sitio está cifrada (HTTPS). Los detalles están en la Política de Privacidad.'
         },
         {
           block: 'Privacidad y seguridad',
@@ -721,12 +721,12 @@ export const translations = {
         {
           block: 'Dudas específicas por producto',
           q: '¿Home Studio funciona con cualquier tipo de espacio?',
-          a: 'Funciona con cualquier espacio interior, como salón, dormitorio, cocina, oficina o local comercial. Solo necesitas **hacer una foto con el móvil** y la IA hace el resto.'
+          a: 'Funciona en cualquier estancia interior: salón, dormitorio, cocina, oficina o tienda. Basta con **hacer una foto con el móvil** y elegir un estilo.'
         },
         {
           block: 'Soporte y contacto',
           q: '¿Cómo puedo contactar con soporte?',
-          a: 'Puedes contactarnos a través del **formulario de esta página**. Respondemos en 1 día laborable. Los planes Profesional y Agencia incluyen soporte prioritario.'
+          a: 'Puede contactarnos a través del **formulario de esta página**. Respondemos en 1 día laborable. Los planes Profesional y Agencia incluyen soporte prioritario.'
         },
         {
           block: 'Soporte y contacto',
@@ -830,14 +830,14 @@ export const translations = {
       sectionTitle: 'Quiénes Somos',
       nameLabel: 'Fundador',
       quote:
-        'Construimos lo que aún no existe para resolver lo que lleva demasiado tiempo molestando. Porque los mejores productos nacen de la frustración, no de la inspiración.'
+        'Construimos lo que aún no existe para resolver lo que lleva demasiado tiempo molestando.'
     },
     contact: {
       sectionTitle: 'Contacto',
       mainTitlePrefix: 'Vamos a ',
       mainTitleHighlight: 'Ampliar',
       mainTitleSuffix: ' su Negocio',
-      description: 'Cuéntenos lo que necesita. Respondo personalmente en 1 día laborable, con una primera idea de plazo y precio.',
+      description: 'Cuéntenos lo que necesita. Luís responde personalmente en 1 día laborable, con una primera idea de plazo y precio.',
       formTitle: 'Envíenos un Mensaje',
       labels: {
         name: 'Nombre',
@@ -858,7 +858,7 @@ export const translations = {
         name: 'Nombre',
         company: 'Su empresa',
         email: 'Email',
-        message: 'Describa su proyecto o desafio...'
+        message: 'Ej.: necesito una app de reservas para mi clínica'
       },
       button: {
         idle: 'Enviar Mensaje',
@@ -873,12 +873,12 @@ export const translations = {
       cookies: 'Cookies',
       complaintsBook: 'Livro de Reclamações',
       footerTagline: 'Apps a medida para pequeñas empresas.',
-      cookieTitle: 'Valoramos su Privacidad',
+      cookieTitle: 'Cookies en este sitio',
       cookieText: 'Utilizamos cookies para mejorar su experiencia y garantizar el funcionamiento técnico del sitio.',
       accept: 'Aceptar Todo',
       decline: 'Solo Esenciales',
       privacyPolicyTitle: 'Política de Privacidad',
-      privacyPolicyText: 'En Amplia Solutions, la protección de sus datos personales es una prioridad absoluta. De acuerdo con el RGPD, le informamos que los datos recopilados se utilizan exclusivamente para responder a su solicitud.',
+      privacyPolicyText: 'Los datos que envía por el formulario de contacto sirven solo para responder a su solicitud. Solo los compartimos con terceros si da su consentimiento expreso, como prevé el RGPD.',
       termsTitle: 'Termos e Condições',
       termsText: 'Ao utilizar o site da Amplia Solutions, concorda com os termos de utilização aqui descritos. O conteúdo deste site é propriedade intelectual da Amplia Solutions e está protegido por direitos de autor.'
     },
