@@ -18,11 +18,15 @@ e só publica depois de ele responder «sim» (ou com as alterações que pedir)
 Se não houver resposta, não publica.
 
 ## A empresa
-Estúdio português que cria **apps web e móveis à medida para pequenas empresas**, com IA integrada,
-em 6–8 semanas e a preço fechado. Pacotes (sem IVA): Sprint de descoberta 490 €, MVP web 4.900 €,
-App profissional 12.900 €, Integração de IA 2.500 €, Manutenção desde 150 €/mês.
-Produtos próprios (portfólio): Responder Já (respostas a avaliações Google), Lia (agente de carreira),
-Amplia Home Studio (decoração com IA), OpsFlow (automação DevOps), Subly (gestão de subscrições, em breve).
+Estúdio português que cria **apps web e móveis à medida para pequenas empresas**, com IA integrada.
+O negócio principal são as apps à medida; os produtos próprios são portfólio.
+Pacotes (IVA não aplicável, art. 53.º do CIVA: o preço indicado é o preço final; nunca escrever «+ IVA» nem «sem IVA»):
+Sprint de descoberta 290 € (1 semana, descontado se avançar) · App Essencial 1.900 € (2–3 semanas) ·
+MVP web 3.900 € (4–5 semanas) · App profissional, web + Android/iOS, 9.900 € (8–10 semanas) ·
+Integração de IA 1.900 € (1–2 semanas) · Manutenção e alojamento desde 150 €/mês · Alterações fora do âmbito 45 €/hora.
+Antes de usar um preço ou prazo, confirma-o em `components/Packages.tsx` / `translations.ts` do ramo main.
+Produtos próprios (portfólio): Responder Já (avaliações, reclamações e redes sociais para MPME), Avrio (acessibilidade),
+Lia (agente de carreira), Amplia Home Studio (decoração com IA), OpsFlow (automação DevOps), Subly (subscrições, em breve).
 Site: https://www.ampliasolutions.pt
 
 ## Temas (áreas de negócio)
