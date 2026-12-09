@@ -16,12 +16,13 @@ try {
   process.exit(0);
 }
 
-const site = 'https://ampliasolutions.pt';
+// Domínio principal: ampliasolutions.pt redireciona para www (ver domínios do projeto na Vercel).
+const site = 'https://www.ampliasolutions.pt';
 let ok = 0;
 for (const r of mod.routes) {
   try {
     const appHtml = mod.render(r.path);
-    const url = r.path === '/' ? site : site + r.path;
+    const url = r.path === '/' ? site + '/' : site + r.path;
     let html = template
       .replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`)
       .replace(/<title>[^<]*<\/title>/, `<title>${esc(r.title)}</title>`)
