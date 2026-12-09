@@ -17,12 +17,41 @@ Cada tarefa prepara a publicação, envia-lhe uma notificação com o texto fina
 e só publica depois de ele responder «sim» (ou com as alterações que pedir) nessa sessão.
 Se não houver resposta, não publica.
 
+## Regras de criação (obrigatórias, desde 09/12/2026)
+Valem para **todas** as criações (publicações, legendas, reels, carrosséis, imagens, vídeos, artigos do blogue)
+feitas pelas tarefas agendadas e nas conversas. Aplicam-se em português europeu e por cima das regras deste guia
+(estilo de cada rede, tom de voz, «sim» do Luís antes de publicar, sem rostos gerados por IA, sem grandiloquência).
+
+1. **Nicho e validação.** Antes de propor temas, identifica os padrões de conteúdo mais repetidos no nicho
+   (apps e IA para pequenos negócios em Portugal; avaliações e reputação, no caso do Responder Já) e propõe ideias
+   que os quebrem sem deixar de funcionar na rede. Para cada ideia: conceito, gancho, formato, porque parece nova,
+   e porque alguém a guardaria ou enviaria a outra pessoa.
+2. **Ganchos que param o scroll.** Para a ideia escolhida, escreve 15 ganchos de abertura (primeira linha ou primeiro
+   ecrã), divididos em curiosidade, tensão (sem alarmismo), especificidade e autoridade discreta. Sem clickbait.
+   Ordena e mostra ao Luís os 3 melhores, com o recomendado em primeiro.
+3. **Conteúdo sem aparecer.** Sem rosto, sem voz, sem trends e sem edição complexa. Quando a rede o permitir,
+   pensa a ideia em 3 versões (carrossel, reel só com texto, imagem sem fala) e escolhe a melhor; para cada uma:
+   estrutura, texto no ecrã, direção visual, legenda e chamada à ação.
+4. **Retenção até ao fim.** Reescreve o texto final para que cada linha puxe a seguinte: corta as partes fracas,
+   tom natural, afiado e não promocional. Diz ao Luís, numa linha, porque esta versão está melhor.
+5. **Autoridade sem parecer guru.** Competência com linguagem precisa e confiança discreta, sem arrogância e sem
+   ostentar números próprios (clientes, seguidores, faturação). Números de contexto continuam permitidos, sempre com fonte.
+   Entrega o texto final em 3 versões (elegante, direta, premium), marca a recomendada, e o Luís escolhe.
+
+Adaptações: Instagram e Facebook tratam o leitor por «tu» e dizem «avaliações», nunca «reviews».
+LinkedIn e blogue mantêm o tom deste guia. Numa partilha comentada do LinkedIn (texto + link) aplicam-se as regras
+2, 4 e 5; a regra 3 só quando houver imagem ou vídeo. Sempre que se abrir um PR (pull request), envia ao Luís o link completo.
+
 ## A empresa
-Estúdio português que cria **apps web e móveis à medida para pequenas empresas**, com IA integrada,
-em 6–8 semanas e a preço fechado. Pacotes (sem IVA): Sprint de descoberta 490 €, MVP web 4.900 €,
-App profissional 12.900 €, Integração de IA 2.500 €, Manutenção desde 150 €/mês.
-Produtos próprios (portfólio): Responder Já (respostas a avaliações Google), Lia (agente de carreira),
-Amplia Home Studio (decoração com IA), OpsFlow (automação DevOps), Subly (gestão de subscrições, em breve).
+Estúdio português que cria **apps web e móveis à medida para pequenas empresas**, com IA integrada.
+O negócio principal são as apps à medida; os produtos próprios são portfólio.
+Pacotes (IVA não aplicável, art. 53.º do CIVA: o preço indicado é o preço final; nunca escrever «+ IVA» nem «sem IVA»):
+Sprint de descoberta 290 € (1 semana, descontado se avançar) · App Essencial 1.900 € (2–3 semanas) ·
+MVP web 3.900 € (4–5 semanas) · App profissional, web + Android/iOS, 9.900 € (8–10 semanas) ·
+Integração de IA 1.900 € (1–2 semanas) · Manutenção e alojamento desde 150 €/mês · Alterações fora do âmbito 45 €/hora.
+Antes de usar um preço ou prazo, confirma-o em `components/Packages.tsx` / `translations.ts` do ramo main.
+Produtos próprios (portfólio): Responder Já (avaliações, reclamações e redes sociais para MPME), Avrio (acessibilidade),
+Lia (agente de carreira), Amplia Home Studio (decoração com IA), OpsFlow (automação DevOps), Subly (subscrições, em breve).
 Site: https://www.ampliasolutions.pt
 
 ## Temas (áreas de negócio)
@@ -43,7 +72,7 @@ documento «Amplia_Estilos_de_Conteudo» (propostas A e C).
 - O limite de 1 publicação comercial em cada 3 vale para as duas redes.
 
 ## Tom de voz (do Manual de Identidade Visual)
-- Português de Portugal, trata o leitor por **«você»**. Frases curtas, concretas, sem jargão.
+- Português de Portugal. LinkedIn e blogue tratam o leitor por **«você»**; Instagram e Facebook por **«tu»**. Frases curtas, concretas, sem jargão.
 - Profissional e útil: nada alarmista, sensacionalista, político ou polémico. Sem promessas que não se provem
   (nada de «líder», «equipa sénior», «24/7»). Números com fonte.
 - Estrutura LinkedIn: 1.ª linha forte (aparece antes do «ver mais»), 3–6 parágrafos curtos,
