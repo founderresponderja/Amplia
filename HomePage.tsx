@@ -188,7 +188,7 @@ export function HomePage() {
 
       <section className="pt-48 pb-32 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-amplia-green/5 blur-[120px] rounded-full -z-10"></div>
-        <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-4 grid lg:grid-cols-[minmax(0,1fr)_auto] gap-12 xl:gap-20 items-center">
           <ScrollReveal>
             <div className="space-y-8">
               <span className="px-4 py-2 bg-amplia-green/10 text-amplia-green rounded-full text-[11px] font-bold uppercase tracking-[0.2em]">{t.hero.badge}</span>
@@ -211,13 +211,14 @@ export function HomePage() {
             </div>
           </ScrollReveal>
           
-          <div className="relative hidden lg:block animate-fade-in-up">
-            <div className="relative z-10 p-4 bg-white dark:bg-neutral-800 rounded-[50px] shadow-2xl border border-gray-100 dark:border-white/5">
+          <div className="relative hidden lg:flex justify-center animate-fade-in-up">
+            {/* Moldura do tamanho do vídeo (9:16): sem espaço vazio à volta; a coluna do texto fica com o resto da largura */}
+            <div className="relative z-10 p-3 bg-white dark:bg-neutral-800 rounded-[44px] shadow-2xl border border-gray-100 dark:border-white/5">
               {reduceMotion ? (
                 <img
                   src="/media/video-atual.jpg"
                   alt={t.hero.videoLabel}
-                  className="rounded-[40px] w-full max-w-[300px] mx-auto aspect-[9/16] object-cover bg-[#1B1A1C]"
+                  className="block rounded-[34px] w-[300px] xl:w-[340px] aspect-[9/16] object-cover bg-[#1B1A1C]"
                 />
               ) : (
                 <video
@@ -228,7 +229,7 @@ export function HomePage() {
                   preload="metadata"
                   poster="/media/video-atual.jpg"
                   aria-label={t.hero.videoLabel}
-                  className="rounded-[40px] w-full max-w-[300px] mx-auto aspect-[9/16] object-cover bg-[#1B1A1C]"
+                  className="block rounded-[34px] w-[300px] xl:w-[340px] aspect-[9/16] object-cover bg-[#1B1A1C]"
                 >
                   {/* Último vídeo do Instagram (9:16): substituir o ficheiro com o mesmo nome a cada reel novo */}
                   <source src="/media/video-atual.mp4" type="video/mp4" />
