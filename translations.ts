@@ -69,17 +69,17 @@ export const translations = {
         {
           block: 'O que é a Amplia Solutions',
           q: 'O que é a Amplia Solutions?',
-          a: 'Somos um estúdio português de desenvolvimento de apps à medida para pequenas empresas, com inteligência artificial integrada. Também desenvolvemos seis produtos próprios: **Responder Já** (gestão de avaliações online), **Lia** (agente de carreira), **Home Studio** (decoração com IA), **Subly** (subscrições e newsletters, em breve), **Avrio** (acessibilidade de sites) e **Relvo** (relatório de sustentabilidade, em breve).'
+          a: 'Somos um estúdio português de desenvolvimento de apps à medida para empresas, com inteligência artificial integrada. Também desenvolvemos quatro produtos próprios, todos para empresas: **Responder Já** (avaliações, reclamações e redes sociais), **Avrio** (acessibilidade de sites), **Relvo** (relatório de sustentabilidade, em breve) e **Home Studio** (propostas de decoração para clientes, em breve).'
         },
         {
           block: 'O que é a Amplia Solutions',
           q: 'Para quem são os vossos produtos?',
-          a: 'Cada produto tem o seu público: o **Responder Já** é para restaurantes, hotéis e negócios locais; a **Lia** é para quem procura emprego ou quer evoluir na carreira; o **Home Studio** é para particulares e profissionais de decoração.'
+          a: 'São todos para empresas: o **Responder Já** para micro, pequenas e médias empresas que recebem avaliações e reclamações; o **Avrio** para quem tem site ou loja online; o **Relvo** para PME a quem bancos ou clientes pedem o relatório de sustentabilidade; o **Home Studio** para lojas de mobiliário e decoração, empresas de remodelação e imobiliárias.'
         },
         {
           block: 'Dúvidas sobre os produtos',
           q: 'Preciso de conhecimentos técnicos para usar os vossos produtos?',
-          a: 'Não. O **Responder Já**, a **Lia** e o **Home Studio** foram desenhados para qualquer pessoa usar sem formação técnica.'
+          a: 'Não. O **Responder Já** e o **Home Studio** foram desenhados para usar sem formação técnica. No **Avrio**, a análise técnica é feita por nós e recebe o relatório em linguagem simples.'
         },
         {
           block: 'Dúvidas sobre os produtos',
@@ -123,13 +123,8 @@ export const translations = {
         },
         {
           block: 'Dúvidas específicas por produto',
-          q: 'A Lia tem acesso ao meu CV e dados pessoais?',
-          a: 'Só acede ao que partilhar. Pode carregar o seu CV para análise e a Lia usa essa informação **apenas para lhe dar sugestões de melhoria** e encontrar vagas compatíveis.'
-        },
-        {
-          block: 'Dúvidas específicas por produto',
-          q: 'O Home Studio funciona com qualquer tipo de espaço?',
-          a: 'Funciona em qualquer divisão interior: sala, quarto, cozinha, escritório ou loja. Basta **tirar uma fotografia com o telemóvel** e escolher um estilo.'
+          q: 'Para que empresas é o Home Studio?',
+          a: 'Para quem vende ou transforma espaços: lojas de mobiliário e decoração, empresas de remodelação e imobiliárias. Com **uma fotografia da divisão** ou as medidas, mostra ao cliente como o espaço pode ficar e quanto custa.'
         },
         {
           block: 'Suporte e contacto',
@@ -165,45 +160,6 @@ export const translations = {
           ]
         },
         {
-          id: 'lia',
-          theme: 'violet',
-          title: 'Carreira e emprego',
-          appName: 'Lia',
-          appDescription: 'O seu agente de carreira com IA: adapta o CV a cada vaga, encontra ofertas compatíveis com a sua experiência e prepara-o para as entrevistas com conselhos práticos.',
-          buttonText: 'Saber mais',
-          url: '/produtos/lia',
-          pricingTitle: 'Planos',
-          pricingPlans: [
-            { name: 'Lançamento', price: 'Em breve', period: '', features: ['Lista de espera disponível'] },
-          ]
-        },
-        {
-          id: 'homestudio',
-          theme: 'green',
-          title: 'Remodelação e decoração',
-          appName: 'Home Studio',
-          appDescription: 'Indique as medidas ou carregue uma foto da divisão e escolha um estilo. O Home Studio gera o ambiente, desenha a planta 2D e lista os produtos de lojas portuguesas, com preços.',
-          buttonText: 'Saber mais',
-          url: '/produtos/amplia-home-studio',
-          pricingTitle: 'Planos',
-          pricingPlans: [
-            { name: 'Lançamento', price: 'Em breve', period: '', features: ['Lista de espera disponível'] },
-          ]
-        },
-        {
-          id: 'subly',
-          theme: 'green',
-          title: 'Subscrições e newsletters',
-          appName: 'Subly',
-          appDescription: 'Lê os extratos e a caixa de correio e encontra todas as subscrições pagas e newsletters. Mostra quanto gasta por mês, avisa antes de cada renovação e cancela as newsletters que já não lê num clique.',
-          buttonText: 'Saber mais',
-          url: '/produtos/subly',
-          pricingTitle: 'Planos',
-          pricingPlans: [
-            { name: 'Lançamento', price: 'Em breve', period: '', features: ['Lista de espera disponível'] },
-          ]
-        },
-        {
           id: 'avrio',
           theme: 'blue',
           title: 'Acessibilidade digital',
@@ -227,6 +183,19 @@ export const translations = {
           appDescription: 'O relatório de sustentabilidade simplificado (norma europeia VSME) que bancos e clientes grandes começam a pedir às PME, feito a partir das faturas de energia e combustíveis. Em português, pronto a enviar, através do seu contabilista.',
           buttonText: 'Saber mais',
           url: '/produtos/relvo',
+          pricingTitle: 'Planos',
+          pricingPlans: [
+            { name: 'Lançamento', price: 'Em breve', period: '', features: ['Lista de espera disponível'] },
+          ]
+        },
+        {
+          id: 'homestudio',
+          theme: 'green',
+          title: 'Decoração e remodelação para empresas',
+          appName: 'Home Studio',
+          appDescription: 'Para lojas de mobiliário e decoração, empresas de remodelação e imobiliárias. A partir de uma foto ou das medidas da divisão, mostra ao cliente o ambiente proposto, a planta 2D e a lista de produtos com preços, antes da encomenda ou do início da obra.',
+          buttonText: 'Saber mais',
+          url: '/produtos/amplia-home-studio',
           pricingTitle: 'Planos',
           pricingPlans: [
             { name: 'Lançamento', price: 'Em breve', period: '', features: ['Lista de espera disponível'] },
@@ -365,17 +334,17 @@ export const translations = {
         {
           block: 'What Amplia Solutions Is',
           q: 'What is Amplia Solutions?',
-          a: 'We are a Portuguese software company that uses AI to solve real business problems. We also build six products of our own: **Responder Já** (online review management), **Lia** (career agent), **Home Studio** (AI interior design), **Subly** (subscriptions and newsletters, coming soon), **Avrio** (website accessibility) and **Relvo** (sustainability report, coming soon). Our main business is building custom apps for small businesses.'
+          a: 'We are a Portuguese studio that builds custom apps for businesses, with AI built in. We also build four products of our own, all for businesses: **Responder Já** (reviews, complaints and social media), **Avrio** (website accessibility), **Relvo** (sustainability report, coming soon) and **Home Studio** (interior design proposals for clients, coming soon).'
         },
         {
           block: 'What Amplia Solutions Is',
           q: 'Who are your products for?',
-          a: 'Each product serves a clear audience: **Responder Já** is for restaurants, hotels, and local businesses; **Lia** is for people looking for jobs or career growth; **Home Studio** is for homeowners and interior professionals.'
+          a: 'They are all for businesses: **Responder Já** for micro, small and medium-sized businesses that receive reviews and complaints; **Avrio** for anyone with a website or online shop; **Relvo** for SMEs whose banks or clients ask for a sustainability report; **Home Studio** for furniture and décor shops, renovation companies and estate agents.'
         },
         {
           block: 'Product Questions',
           q: 'Do I need technical knowledge to use your products?',
-          a: 'No. **Responder Já**, **Lia**, and **Home Studio** are designed for anyone to use without technical training.'
+          a: 'No. **Responder Já** and **Home Studio** are designed to be used without technical training. With **Avrio**, we do the technical review and you receive a plain-language report.'
         },
         {
           block: 'Product Questions',
@@ -419,13 +388,8 @@ export const translations = {
         },
         {
           block: 'Product-Specific Questions',
-          q: 'Does Lia access my CV and personal data?',
-          a: 'Only what you share. You can upload your CV for analysis, and Lia uses that information **only to suggest improvements** and find matching opportunities.'
-        },
-        {
-          block: 'Product-Specific Questions',
-          q: 'Does Home Studio work with any type of space?',
-          a: 'It works in any indoor room: living room, bedroom, kitchen, office or shop. Just **take a photo with your phone** and pick a style.'
+          q: 'Which businesses is Home Studio for?',
+          a: 'For businesses that sell or transform spaces: furniture and décor shops, renovation companies and estate agents. With **a photo of the room** or its measurements, you show your client how the space could look and what it costs.'
         },
         {
           block: 'Support and Contact',
@@ -461,45 +425,6 @@ export const translations = {
           ]
         },
         {
-          id: 'lia',
-          theme: 'violet',
-          title: 'Career and jobs',
-          appName: 'Lia',
-          appDescription: 'Your AI career agent: tailors your CV to each job, finds openings that match your experience and prepares you for interviews with practical advice.',
-          buttonText: 'Learn more',
-          url: '/produtos/lia',
-          pricingTitle: 'Plans',
-          pricingPlans: [
-            { name: 'Launch', price: 'Coming soon', period: '', features: ['Waitlist open'] },
-          ]
-        },
-        {
-          id: 'homestudio',
-          theme: 'green',
-          title: 'Renovation and interiors',
-          appName: 'Home Studio',
-          appDescription: 'Enter the room size or upload a photo and pick a style. Home Studio generates the room, draws the 2D floor plan and lists products from Portuguese stores, with prices.',
-          buttonText: 'Learn more',
-          url: '/produtos/amplia-home-studio',
-          pricingTitle: 'Plans',
-          pricingPlans: [
-            { name: 'Launch', price: 'Coming soon', period: '', features: ['Waitlist open'] },
-          ]
-        },
-        {
-          id: 'subly',
-          theme: 'green',
-          title: 'Subscriptions and newsletters',
-          appName: 'Subly',
-          appDescription: 'Reads your bank statements and your inbox and finds every paid subscription and newsletter. Shows what you spend each month, warns you before each renewal and unsubscribes from the newsletters you no longer read in one click.',
-          buttonText: 'Learn more',
-          url: '/produtos/subly',
-          pricingTitle: 'Plans',
-          pricingPlans: [
-            { name: 'Launch', price: 'Coming soon', period: '', features: ['Waitlist open'] },
-          ]
-        },
-        {
           id: 'avrio',
           theme: 'blue',
           title: 'Digital accessibility',
@@ -523,6 +448,19 @@ export const translations = {
           appDescription: 'The simplified sustainability report (EU VSME standard) that banks and large clients are starting to ask SMEs for, built from energy and fuel invoices. Ready to send, through your accountant.',
           buttonText: 'Learn more',
           url: '/produtos/relvo',
+          pricingTitle: 'Plans',
+          pricingPlans: [
+            { name: 'Launch', price: 'Coming soon', period: '', features: ['Waitlist open'] },
+          ]
+        },
+        {
+          id: 'homestudio',
+          theme: 'green',
+          title: 'Interiors and renovation for businesses',
+          appName: 'Home Studio',
+          appDescription: 'For furniture and décor shops, renovation companies and estate agents. From a photo or the room measurements, show your client the proposed room, the 2D floor plan and the product list with prices, before the order or the works begin.',
+          buttonText: 'Learn more',
+          url: '/produtos/amplia-home-studio',
           pricingTitle: 'Plans',
           pricingPlans: [
             { name: 'Launch', price: 'Coming soon', period: '', features: ['Waitlist open'] },
@@ -661,17 +599,17 @@ export const translations = {
         {
           block: 'Qué es Amplia Solutions',
           q: '¿Qué es Amplia Solutions?',
-          a: 'Somos una empresa portuguesa de software que usa IA para resolver problemas reales de negocio. Nuestra actividad principal es crear apps a medida para pequeñas empresas. También desarrollamos seis productos propios: **Responder Já** (gestión de reseñas online), **Lia** (agente de carrera), **Home Studio** (decoración con IA), **Subly** (suscripciones y newsletters, próximamente), **Avrio** (accesibilidad web) y **Relvo** (informe de sostenibilidad, próximamente).'
+          a: 'Somos un estudio portugués que crea apps a medida para empresas, con inteligencia artificial integrada. También desarrollamos cuatro productos propios, todos para empresas: **Responder Já** (reseñas, reclamaciones y redes sociales), **Avrio** (accesibilidad web), **Relvo** (informe de sostenibilidad, próximamente) y **Home Studio** (propuestas de decoración para clientes, próximamente).'
         },
         {
           block: 'Qué es Amplia Solutions',
           q: '¿Para quién son vuestros productos?',
-          a: 'Cada producto tiene su público: **Responder Já** es para restaurantes, hoteles y negocios locales; **Lia** es para quien busca empleo o crecimiento profesional; **Home Studio** es para particulares y profesionales de decoración.'
+          a: 'Todos son para empresas: **Responder Já** para micro, pequeñas y medianas empresas que reciben reseñas y reclamaciones; **Avrio** para quien tiene web o tienda online; **Relvo** para pymes a las que bancos o clientes piden el informe de sostenibilidad; **Home Studio** para tiendas de muebles y decoración, empresas de reformas e inmobiliarias.'
         },
         {
           block: 'Dudas sobre los productos',
           q: '¿Necesito conocimientos técnicos para usar vuestros productos?',
-          a: 'No. **Responder Já**, **Lia** y **Home Studio** están diseñados para que cualquier persona los use sin formación técnica.'
+          a: 'No. **Responder Já** y **Home Studio** están diseñados para usarse sin formación técnica. En **Avrio**, el análisis técnico lo hacemos nosotros y recibe el informe en lenguaje sencillo.'
         },
         {
           block: 'Dudas sobre los productos',
@@ -715,13 +653,8 @@ export const translations = {
         },
         {
           block: 'Dudas específicas por producto',
-          q: '¿Lia tiene acceso a mi CV y datos personales?',
-          a: 'Solo accede a lo que tú compartes. Puedes subir tu CV para análisis y Lia usa esa información **solo para darte sugerencias de mejora** y encontrar vacantes compatibles.'
-        },
-        {
-          block: 'Dudas específicas por producto',
-          q: '¿Home Studio funciona con cualquier tipo de espacio?',
-          a: 'Funciona en cualquier estancia interior: salón, dormitorio, cocina, oficina o tienda. Basta con **hacer una foto con el móvil** y elegir un estilo.'
+          q: '¿Para qué empresas es Home Studio?',
+          a: 'Para quien vende o transforma espacios: tiendas de muebles y decoración, empresas de reformas e inmobiliarias. Con **una foto de la estancia** o sus medidas, muestra al cliente cómo puede quedar el espacio y cuánto cuesta.'
         },
         {
           block: 'Soporte y contacto',
@@ -757,45 +690,6 @@ export const translations = {
           ]
         },
         {
-          id: 'lia',
-          theme: 'violet',
-          title: 'Carrera y empleo',
-          appName: 'Lia',
-          appDescription: 'Tu agente de carrera con IA: adapta tu CV a cada oferta, encuentra empleos compatibles con tu experiencia y te prepara para las entrevistas con consejos prácticos.',
-          buttonText: 'Saber más',
-          url: '/produtos/lia',
-          pricingTitle: 'Planes',
-          pricingPlans: [
-            { name: 'Lanzamiento', price: 'Próximamente', period: '', features: ['Lista de espera abierta'] },
-          ]
-        },
-        {
-          id: 'homestudio',
-          theme: 'green',
-          title: 'Reforma y decoración',
-          appName: 'Home Studio',
-          appDescription: 'Indica las medidas o sube una foto de la estancia y elige un estilo. Home Studio genera el ambiente, dibuja el plano 2D y enumera productos de tiendas portuguesas, con precios.',
-          buttonText: 'Saber más',
-          url: '/produtos/amplia-home-studio',
-          pricingTitle: 'Planes',
-          pricingPlans: [
-            { name: 'Lanzamiento', price: 'Próximamente', period: '', features: ['Lista de espera abierta'] },
-          ]
-        },
-        {
-          id: 'subly',
-          theme: 'green',
-          title: 'Suscripciones y newsletters',
-          appName: 'Subly',
-          appDescription: 'Lee tus extractos y tu bandeja de entrada y encuentra todas las suscripciones de pago y newsletters. Muestra cuánto gastas al mes, avisa antes de cada renovación y te da de baja de las newsletters que ya no lees con un clic.',
-          buttonText: 'Más información',
-          url: '/produtos/subly',
-          pricingTitle: 'Planes',
-          pricingPlans: [
-            { name: 'Lanzamiento', price: 'Próximamente', period: '', features: ['Lista de espera abierta'] },
-          ]
-        },
-        {
           id: 'avrio',
           theme: 'blue',
           title: 'Accesibilidad digital',
@@ -819,6 +713,19 @@ export const translations = {
           appDescription: 'El informe de sostenibilidad simplificado (norma europea VSME) que bancos y grandes clientes empiezan a pedir a las pymes, a partir de las facturas de energía y combustibles. Listo para enviar, a través de tu asesor.',
           buttonText: 'Más información',
           url: '/produtos/relvo',
+          pricingTitle: 'Planes',
+          pricingPlans: [
+            { name: 'Lanzamiento', price: 'Próximamente', period: '', features: ['Lista de espera abierta'] },
+          ]
+        },
+        {
+          id: 'homestudio',
+          theme: 'green',
+          title: 'Decoración y reformas para empresas',
+          appName: 'Home Studio',
+          appDescription: 'Para tiendas de muebles y decoración, empresas de reformas e inmobiliarias. A partir de una foto o de las medidas de la estancia, muestra al cliente el ambiente propuesto, el plano 2D y la lista de productos con precios, antes del pedido o de empezar la obra.',
+          buttonText: 'Saber más',
+          url: '/produtos/amplia-home-studio',
           pricingTitle: 'Planes',
           pricingPlans: [
             { name: 'Lanzamiento', price: 'Próximamente', period: '', features: ['Lista de espera abierta'] },

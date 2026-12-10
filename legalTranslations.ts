@@ -143,9 +143,11 @@ export const legalTranslations: Record<AppLanguage, LegalContent> = {
         {
           heading: '2. Descrição dos serviços',
           bullets: [
-            'Responder Já - plataforma de IA para resposta a avaliações online.',
-            'Lia - agente de carreira com IA.',
-            'Home Studio - redesenho de espaços com IA.',
+            'Desenvolvimento de aplicações à medida para empresas.',
+            'Responder Já - plataforma de IA para resposta a avaliações, reclamações e redes sociais, para empresas.',
+            'Avrio - diagnóstico, auditoria e acompanhamento da acessibilidade de sites e lojas online.',
+            'Relvo - relatório de sustentabilidade simplificado (VSME) para PME (em breve).',
+            'Home Studio - propostas de decoração com IA para lojas, empresas de remodelação e imobiliárias (em breve).',
           ],
         },
         {
@@ -371,9 +373,11 @@ export const legalTranslations: Record<AppLanguage, LegalContent> = {
         {
           heading: '2. Services description',
           bullets: [
-            'Responder Ja - AI platform for online review responses.',
-            'Lia - AI career agent.',
-            'Home Studio - AI-powered interior redesign.',
+            'Custom app development for businesses.',
+            'Responder Já - AI platform for replies to reviews, complaints and social media, for businesses.',
+            'Avrio - accessibility check, audit and monitoring for websites and online shops.',
+            'Relvo - simplified sustainability report (VSME) for SMEs (coming soon).',
+            'Home Studio - AI interior design proposals for shops, renovation companies and estate agents (coming soon).',
           ],
         },
         {
@@ -599,9 +603,11 @@ export const legalTranslations: Record<AppLanguage, LegalContent> = {
         {
           heading: '2. Descripción de servicios',
           bullets: [
-            'Responder Já - plataforma de IA para respuestas a reseñas online.',
-            'Lia - agente de carrera profesional con IA.',
-            'Home Studio - rediseño de espacios con IA.',
+            'Desarrollo de aplicaciones a medida para empresas.',
+            'Responder Já - plataforma de IA para respuestas a reseñas, reclamaciones y redes sociales, para empresas.',
+            'Avrio - diagnóstico, auditoría y seguimiento de la accesibilidad de webs y tiendas online.',
+            'Relvo - informe de sostenibilidad simplificado (VSME) para pymes (próximamente).',
+            'Home Studio - propuestas de decoración con IA para tiendas, empresas de reformas e inmobiliarias (próximamente).',
           ],
         },
         {
