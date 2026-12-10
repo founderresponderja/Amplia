@@ -40,44 +40,14 @@ export function AppRoutes() {
         }
       />
       <Route
-        path="/produtos/lia"
-        element={
-          <ProductComingSoonPage
-            title="Lia — Agente de Carreira com IA"
-            description="O seu agente de carreira com IA: adapta o CV a cada vaga, encontra ofertas compatíveis e prepara-o para as entrevistas."
-            imageUrl={PRODUCT_SCREENSHOTS.lia}
-            imageAlt="Ecrã da Lia com a pontuação do CV e as sugestões de melhoria"
-            waitlistKey="lia"
-            pricingPlans={[
-              { name: 'Lançamento', price: 'Em breve', features: ['Lista de espera disponível'] },
-            ]}
-          />
-        }
-      />
-      <Route
         path="/produtos/amplia-home-studio"
         element={
           <ProductComingSoonPage
             title="Home Studio"
-            description="Indique as medidas ou carregue uma foto da divisão e receba o ambiente, a planta 2D e a lista de produtos com preços."
+            description="Para lojas de mobiliário e decoração, empresas de remodelação e imobiliárias: a partir de uma foto ou das medidas da divisão, mostre ao cliente o ambiente proposto, a planta 2D e a lista de produtos com preços."
             imageUrl={PRODUCT_SCREENSHOTS.homestudio}
             imageAlt="Ecrã do Home Studio com o ambiente gerado e a lista de produtos com preços"
             waitlistKey="homestudio"
-            pricingPlans={[
-              { name: 'Lançamento', price: 'Em breve', features: ['Lista de espera disponível'] },
-            ]}
-          />
-        }
-      />
-      <Route
-        path="/produtos/subly"
-        element={
-          <ProductComingSoonPage
-            title="Subly"
-            description="Encontra nos extratos e na caixa de correio todas as subscrições pagas e newsletters. Avisa antes de cada renovação e cancela as newsletters que já não lê num clique."
-            imageUrl={PRODUCT_SCREENSHOTS.subly}
-            imageAlt="Ecrã do Subly com o total do mês e as próximas cobranças"
-            waitlistKey="subly"
             pricingPlans={[
               { name: 'Lançamento', price: 'Em breve', features: ['Lista de espera disponível'] },
             ]}

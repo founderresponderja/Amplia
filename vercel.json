@@ -68,6 +68,11 @@
       "source": "/produtos/:slug(ressoa|amplia-social)",
       "destination": "/produtos/responder-ja",
       "permanent": false
+    },
+    {
+      "source": "/produtos/:slug(lia|subly)",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

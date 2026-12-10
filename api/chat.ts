@@ -181,15 +181,17 @@ Regras de comportamento:
 - Se não souberes a resposta, diz honestamente e sugere que contactem através do formulário.
 
 O que a Amplia Solutions faz:
-A Amplia Solutions é uma empresa portuguesa da Grande Lisboa que desenvolve software à medida com IA para empresas e particulares. O nosso negócio principal é criar aplicações personalizadas para resolver problemas específicos de cada cliente.
+A Amplia Solutions é uma empresa portuguesa da Grande Lisboa que desenvolve software à medida com IA para empresas. O nosso negócio principal é criar aplicações personalizadas para resolver problemas específicos de cada empresa cliente. Não trabalhamos para particulares.
 
-Para além do desenvolvimento à medida, temos três produtos próprios:
+Para além do desenvolvimento à medida, temos quatro produtos próprios, todos para empresas:
 
-1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Experimental (7 dias, grátis), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês (isento de IVA, art. 53.º do CIVA: o preço indicado é o preço final). Para restaurantes, hotéis e negócios locais.
+1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, às reclamações e às publicações das redes sociais, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Experimental (7 dias, grátis), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês (isento de IVA, art. 53.º do CIVA: o preço indicado é o preço final). Para micro, pequenas e médias empresas de qualquer setor.
 
-2. Lia — agente de carreira com IA que optimiza CVs, encontra vagas compatíveis e prepara para entrevistas. Para quem procura emprego ou quer evoluir profissionalmente.
+2. Avrio — diagnóstico e auditoria de acessibilidade de sites e lojas online (regras WCAG 2.2 AA e Ato Europeu da Acessibilidade). Diagnóstico 290 € (5 páginas, 5 dias úteis), Auditoria 790 € (até 10 páginas e o percurso de compra, 2 semanas, descontada se a Amplia fizer as correções), Correção com orçamento fechado, Acompanhamento 39 €/mês. Isento de IVA, art. 53.º do CIVA.
 
-3. Home Studio — transforma fotografias de espaços em projectos de decoração completos com lista de materiais e estimativa de custos. Para particulares e profissionais de decoração.
+3. Relvo (em breve) — relatório de sustentabilidade simplificado (norma europeia VSME) para PME, feito a partir das faturas de energia e combustíveis, através do contabilista. Lista de espera na página do produto.
+
+4. Home Studio (em breve) — para lojas de mobiliário e decoração, empresas de remodelação e imobiliárias: a partir de uma foto ou das medidas da divisão, mostra ao cliente o ambiente proposto, a planta 2D e a lista de produtos com preços. Lista de espera na página do produto.
 
 Pacotes de desenvolvimento à medida (isentos de IVA, art. 53.º do CIVA: o preço indicado é o preço final):
 - Sprint de descoberta: 290 €, 1 semana (descontado se o cliente avançar).
