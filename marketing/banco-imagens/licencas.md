@@ -15,3 +15,4 @@
 | pme-dono-mercearia-telefone.jpg | https://www.pexels.com/photo/8475194/ | ver página (Pexels) — dono de mercearia ao telefone, à porta da loja | Pexels | 2026-12-14 |
 | pme-mae-filha-caixa-restaurante.jpg | https://www.pexels.com/photo/4473504/ | ver página (Pexels) — mãe e filha na caixa de um restaurante | Pexels | 2026-12-14 |
 | avaliacoes-cliente-saco-telemovel.jpg | https://www.pexels.com/photo/9461316/ | ver página (Pexels) — cliente com saco e telemóvel (só mãos) | Pexels | 2026-12-14 |
+| musica/natal-vibehorn-christmas.mp3 | Pixabay Music, faixa n.º 631647 (ficheiro original vibehorn-christmas-631647.mp3) | vibehorn | Licença de conteúdo Pixabay | 2026-12-14 |
