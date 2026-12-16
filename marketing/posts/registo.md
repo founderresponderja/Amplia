@@ -22,3 +22,4 @@
 | 2026-12-14 | partilha | Computadores 10,5% mais caros nos EUA por causa da procura de memória para IA; listar equipamentos e planear a renovação de 2027 (via Jornal de Negócios) | https://www.linkedin.com/feed/update/urn:li:share:7538287262804041728/ |
 | 2026-12-15 | partilha | Literacia em IA exigida pelo regulamento europeu também às PME que usam IA; listar ferramentas e escrever duas regras de utilização (diagnóstico gratuito da DIS, via Human Resources Portugal) | https://www.linkedin.com/feed/update/urn:li:share:7538598923251326976/ |
 | 2026-12-16 | instagram · carrossel | Horário de Natal na ficha Google: marcar horário especial para 24, 25, 31/12 e 1/1 | https://www.instagram.com/p/DhApVUIDuAY/ |
+| 2026-12-16 | imagem | Livro de Reclamações: 4 passos dentro dos 15 dias úteis (guia prático; reclamações; DL 156/2005 na redação do DL 74/2017) | https://www.linkedin.com/feed/update/urn:li:share:7538991508646121473/ |
