@@ -24,3 +24,4 @@
 | 2026-12-16 | instagram · carrossel | Horário de Natal na ficha Google: marcar horário especial para 24, 25, 31/12 e 1/1 | https://www.instagram.com/p/DhApVUIDuAY/ |
 | 2026-12-16 | imagem | Livro de Reclamações: 4 passos dentro dos 15 dias úteis (guia prático; reclamações; DL 156/2005 na redação do DL 74/2017) | https://www.linkedin.com/feed/update/urn:li:share:7538991508646121473/ |
 | 2026-12-17 | partilha | Descoberta por IA: assistentes recomendam empresas com dados e avaliações coerentes; rever nome, morada, telefone, horário e serviços em todos os sítios (7 tendências PME 2027 da Páginas Amarelas, via Executive Digest) | https://www.linkedin.com/feed/update/urn:li:share:7539323792230187008/ |
+| 2026-12-17 | instagram · reel · humor (reel de teste) | «Com contribuinte?»: diálogo ao balcão em dezembro, com música de Natal | https://www.instagram.com/reel/DhEA30Wg0-u/ |
