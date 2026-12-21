@@ -8,6 +8,7 @@ export const PRODUCT_SCREENSHOTS = {
   social: '/produtos/social-mockup.jpg',
   avrio: '/produtos/avrio-mockup.jpg',
   relvo: '/produtos/relvo-mockup.jpg',
+  fuso: '/produtos/fuso-mockup.jpg',
 } as const;
 
 export type ProductWaitlistKey = keyof typeof PRODUCT_SCREENSHOTS;

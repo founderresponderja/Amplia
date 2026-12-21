@@ -56,6 +56,9 @@ export function Footer() {
           <Link to="/termos" className="hover:text-amplia-green transition-colors">
             {t.legal.terms}
           </Link>
+          <Link to="/seguranca" className="hover:text-amplia-green transition-colors">
+            {t.legal.security}
+          </Link>
           <a
             href="https://www.livroreclamacoes.pt"
             target="_blank"

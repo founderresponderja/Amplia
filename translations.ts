@@ -69,7 +69,7 @@ export const translations = {
         {
           block: 'O que é a Amplia Solutions',
           q: 'O que é a Amplia Solutions?',
-          a: 'Somos um estúdio português de desenvolvimento de apps à medida para empresas, com inteligência artificial integrada. Também desenvolvemos quatro produtos próprios, todos para empresas: **Responder Já** (avaliações, reclamações e redes sociais), **Avrio** (acessibilidade de sites), **Relvo** (relatório de sustentabilidade, em breve) e **Home Studio** (propostas de decoração para clientes, em breve).'
+          a: 'Somos um estúdio português de desenvolvimento de apps à medida para empresas, com inteligência artificial integrada. Também desenvolvemos cinco produtos próprios, todos para empresas: **Responder Já** (avaliações, reclamações e redes sociais), **Avrio** (acessibilidade de sites), **Relvo** (relatório de sustentabilidade, em breve), **Fuso** (registo de incidentes de software, em breve) e **Home Studio** (propostas de decoração para clientes, em breve).'
         },
         {
           block: 'O que é a Amplia Solutions',
@@ -189,6 +189,19 @@ export const translations = {
           ]
         },
         {
+          id: 'fuso',
+          theme: 'blue',
+          title: 'Gestão de incidentes de software',
+          appName: 'Fuso',
+          appDescription: 'O Fuso by Amplia ajuda pequenas equipas de software a documentar incidentes, da identificação da versão afetada à prova da correção. Cada facto fica ligado à sua prova, e o que falta confirmar fica à vista.',
+          buttonText: 'Saber mais',
+          url: '/produtos/fuso',
+          pricingTitle: 'Planos',
+          pricingPlans: [
+            { name: 'Lançamento', price: 'Em breve', period: '', features: ['Lista de espera disponível'] },
+          ]
+        },
+        {
           id: 'homestudio',
           theme: 'green',
           title: 'Decoração e remodelação para empresas',
@@ -247,6 +260,7 @@ export const translations = {
     legal: {
       privacy: 'Privacidade',
       terms: 'Termos',
+      security: 'Segurança',
       cookies: 'Cookies',
       complaintsBook: 'Livro de Reclamações',
       footerTagline: 'Apps à medida para pequenas empresas.',
@@ -334,7 +348,7 @@ export const translations = {
         {
           block: 'What Amplia Solutions Is',
           q: 'What is Amplia Solutions?',
-          a: 'We are a Portuguese studio that builds custom apps for businesses, with AI built in. We also build four products of our own, all for businesses: **Responder Já** (reviews, complaints and social media), **Avrio** (website accessibility), **Relvo** (sustainability report, coming soon) and **Home Studio** (interior design proposals for clients, coming soon).'
+          a: 'We are a Portuguese studio that builds custom apps for businesses, with AI built in. We also build five products of our own, all for businesses: **Responder Já** (reviews, complaints and social media), **Avrio** (website accessibility), **Relvo** (sustainability report, coming soon), **Fuso** (software incident records, coming soon) and **Home Studio** (interior design proposals for clients, coming soon).'
         },
         {
           block: 'What Amplia Solutions Is',
@@ -454,6 +468,19 @@ export const translations = {
           ]
         },
         {
+          id: 'fuso',
+          theme: 'blue',
+          title: 'Software incident records',
+          appName: 'Fuso',
+          appDescription: 'Fuso by Amplia helps small software teams document incidents, from identifying the affected version to proving the fix. Every fact is linked to its evidence, and whatever is still unconfirmed stays visible.',
+          buttonText: 'Learn more',
+          url: '/produtos/fuso',
+          pricingTitle: 'Plans',
+          pricingPlans: [
+            { name: 'Launch', price: 'Coming soon', period: '', features: ['Waiting list open'] },
+          ]
+        },
+        {
           id: 'homestudio',
           theme: 'green',
           title: 'Interiors and renovation for businesses',
@@ -512,6 +539,7 @@ export const translations = {
     legal: {
       privacy: 'Privacy',
       terms: 'Terms',
+      security: 'Security',
       cookies: 'Cookies',
       complaintsBook: 'Livro de Reclamações',
       footerTagline: 'Custom apps for small businesses.',
@@ -599,7 +627,7 @@ export const translations = {
         {
           block: 'Qué es Amplia Solutions',
           q: '¿Qué es Amplia Solutions?',
-          a: 'Somos un estudio portugués que crea apps a medida para empresas, con inteligencia artificial integrada. También desarrollamos cuatro productos propios, todos para empresas: **Responder Já** (reseñas, reclamaciones y redes sociales), **Avrio** (accesibilidad web), **Relvo** (informe de sostenibilidad, próximamente) y **Home Studio** (propuestas de decoración para clientes, próximamente).'
+          a: 'Somos un estudio portugués que crea apps a medida para empresas, con inteligencia artificial integrada. También desarrollamos cinco productos propios, todos para empresas: **Responder Já** (reseñas, reclamaciones y redes sociales), **Avrio** (accesibilidad web), **Relvo** (informe de sostenibilidad, próximamente), **Fuso** (registro de incidentes de software, próximamente) y **Home Studio** (propuestas de decoración para clientes, próximamente).'
         },
         {
           block: 'Qué es Amplia Solutions',
@@ -719,6 +747,19 @@ export const translations = {
           ]
         },
         {
+          id: 'fuso',
+          theme: 'blue',
+          title: 'Gestión de incidentes de software',
+          appName: 'Fuso',
+          appDescription: 'Fuso by Amplia ayuda a pequeños equipos de software a documentar incidentes, desde la identificación de la versión afectada hasta la prueba de la corrección. Cada hecho queda vinculado a su prueba y lo que falta por confirmar queda a la vista.',
+          buttonText: 'Más información',
+          url: '/produtos/fuso',
+          pricingTitle: 'Planes',
+          pricingPlans: [
+            { name: 'Lanzamiento', price: 'Próximamente', period: '', features: ['Lista de espera disponible'] },
+          ]
+        },
+        {
           id: 'homestudio',
           theme: 'green',
           title: 'Decoración y reformas para empresas',
@@ -777,6 +818,7 @@ export const translations = {
     legal: {
       privacy: 'Privacidade',
       terms: 'Termos',
+      security: 'Seguridad',
       cookies: 'Cookies',
       complaintsBook: 'Livro de Reclamações',
       footerTagline: 'Apps a medida para pequeñas empresas.',

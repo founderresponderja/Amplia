@@ -5,7 +5,7 @@ import { analyticsCookiesAllowed } from './cookiePreference';
 import { HomePage } from './HomePage';
 import { ProductComingSoonPage } from './components/ProductComingSoonPage';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
-import { CookiesPage, PrivacyPage, TermsPage } from './LegalPages';
+import { CookiesPage, PrivacyPage, SecurityPage, TermsPage } from './LegalPages';
 import { PRODUCT_SCREENSHOTS } from './productPages';
 
 function VercelAnalyticsIfConsented() {
@@ -25,6 +25,7 @@ export function AppRoutes() {
       <Route path="/privacidade" element={<PrivacyPage />} />
       <Route path="/termos" element={<TermsPage />} />
       <Route path="/cookies" element={<CookiesPage />} />
+      <Route path="/seguranca" element={<SecurityPage />} />
       <Route
         path="/produtos/responder-ja"
         element={
@@ -87,6 +88,21 @@ export function AppRoutes() {
             imageUrl={PRODUCT_SCREENSHOTS.relvo}
             imageAlt="Ecrã do Relvo com as emissões do ano e as fontes de emissões"
             waitlistKey="relvo"
+            pricingPlans={[
+              { name: 'Lançamento', price: 'Em breve', features: ['Lista de espera disponível'] },
+            ]}
+          />
+        }
+      />
+      <Route
+        path="/produtos/fuso"
+        element={
+          <ProductComingSoonPage
+            title="Fuso"
+            description="O Fuso by Amplia ajuda pequenas equipas de software a documentar incidentes, da identificação da versão afetada à prova da correção. Cada facto fica ligado à sua prova, e o que falta confirmar fica à vista."
+            imageUrl={PRODUCT_SCREENSHOTS.fuso}
+            imageAlt="Maquete do Fuso com a cronologia de um incidente fictício, do alerta à correção publicada"
+            waitlistKey="fuso"
             pricingPlans={[
               { name: 'Lançamento', price: 'Em breve', features: ['Lista de espera disponível'] },
             ]}

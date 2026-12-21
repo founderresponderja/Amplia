@@ -13,6 +13,7 @@ type LegalContent = {
   privacy: { title: string; sections: Section[] };
   terms: { title: string; sections: Section[] };
   cookies: { title: string; sections: Section[] };
+  security: { title: string; sections: Section[] };
   cookieBanner: {
     textBeforePrivacyLink: string;
     privacyPolicyLinkLabel: string;
@@ -241,6 +242,79 @@ export const legalTranslations: Record<AppLanguage, LegalContent> = {
           paragraphs: [
             'O banner surge na primeira visita quando ainda não existe uma preferência guardada. Pode alterar as suas escolhas a qualquer momento através do botão «Configurar» no banner (quando visível) ou limpando os dados do site no browser.',
           ],
+        },
+      ],
+    },
+    security: {
+      title: 'Segurança',
+      sections: [
+        {
+          heading: 'Como reportar uma falha de segurança',
+          paragraphs: [
+            'Se encontrou uma vulnerabilidade neste site ou num produto da Amplia, escreva para seguranca@ampliasolutions.pt.',
+            'Indique o endereço ou a funcionalidade afetada, os passos para reproduzir a falha e o impacto que observou. Não inclua dados pessoais de outras pessoas a que tenha tido acesso.',
+          ],
+          link: { label: 'security.txt', href: '/.well-known/security.txt' },
+        },
+        {
+          heading: 'O que fazemos depois',
+          bullets: [
+            'Confirmamos a receção em 3 dias úteis.',
+            'Mantemo-lo informado até a falha estar corrigida.',
+            'Não tomamos medidas judiciais contra quem reporta de boa-fé e respeita as regras abaixo.',
+            'Se quiser, referimos o seu nome quando publicarmos o aviso da correção.',
+          ],
+        },
+        {
+          heading: 'Regras para testar',
+          bullets: [
+            'Não aceda, não altere nem apague dados de outras pessoas. Pare assim que tiver prova da falha.',
+            'Não faça testes de negação de serviço, envio de spam ou engenharia social.',
+            'Não divulgue a falha antes de estar corrigida ou de passarem 90 dias sobre o seu relato, o que acontecer primeiro.',
+          ],
+        },
+        {
+          heading: 'Âmbito',
+          paragraphs: [
+            'Esta política abrange ampliasolutions.pt e o Responder Já (responderja.pt). Falhas nos serviços de terceiros que usamos (por exemplo, Vercel, Google ou Resend) devem ser reportadas diretamente a essas empresas.',
+          ],
+        },
+        {
+          heading: 'Como este site trata os dados',
+          bullets: [
+            'Alojamento na Vercel. As funções do servidor deste site correm na região de Frankfurt (Alemanha).',
+            'O assistente de IA usa o Google Gemini, através da Vertex AI da Google Cloud. Cada pergunta e a resposta são enviadas por email à equipa da Amplia.',
+            'Os formulários de contacto e de lista de espera são enviados por email através da Resend.',
+            'As estatísticas de visitas (Vercel Web Analytics) só são ativadas com o seu consentimento.',
+            'A ligação é sempre encriptada (HTTPS com HSTS). O site não pode ser incorporado noutros sites e só carrega conteúdos de origens autorizadas.',
+            'Os formulários limitam o número de envios e só aceitam pedidos feitos a partir deste site.',
+          ],
+          paragraphs: ['A lista completa de subcontratantes está na Política de Privacidade.'],
+        },
+        {
+          heading: 'Incidentes com dados pessoais',
+          paragraphs: [
+            'Se um incidente afetar dados pessoais, notificamos a CNPD no prazo de 72 horas sempre que o RGPD o exija e informamos as pessoas afetadas quando o risco para elas for elevado.',
+          ],
+        },
+        {
+          heading: 'Atualizações de segurança dos produtos',
+          paragraphs: [
+            'Os produtos disponíveis hoje funcionam online (Responder Já) ou são serviços prestados pela equipa (Avrio). Não há software para instalar: as correções são aplicadas por nós, sem ação do cliente.',
+          ],
+        },
+        {
+          heading: 'Avisos de segurança',
+          paragraphs: ['Ainda não publicámos avisos de segurança. Quando corrigirmos uma falha que afete clientes, o aviso fica nesta secção.'],
+        },
+        {
+          heading: 'Contactos',
+          bullets: [
+            'Falhas de segurança: seguranca@ampliasolutions.pt',
+            'Dados pessoais e privacidade: privacidade@ampliasolutions.pt',
+            'Outros assuntos: geral@ampliasolutions.pt',
+          ],
+          paragraphs: ['Última atualização: 21 de dezembro de 2026.'],
         },
       ],
     },
@@ -474,6 +548,79 @@ export const legalTranslations: Record<AppLanguage, LegalContent> = {
         },
       ],
     },
+    security: {
+      title: 'Security',
+      sections: [
+        {
+          heading: 'How to report a security issue',
+          paragraphs: [
+            'If you find a vulnerability on this website or in an Amplia product, email seguranca@ampliasolutions.pt.',
+            'Tell us the address or feature affected, the steps to reproduce the issue and the impact you observed. Do not include personal data of other people that you may have accessed.',
+          ],
+          link: { label: 'security.txt', href: '/.well-known/security.txt' },
+        },
+        {
+          heading: 'What we do next',
+          bullets: [
+            'We acknowledge your report within 3 working days.',
+            'We keep you informed until the issue is fixed.',
+            'We will not take legal action against anyone who reports in good faith and follows the rules below.',
+            'If you wish, we credit you when we publish the fix notice.',
+          ],
+        },
+        {
+          heading: 'Testing rules',
+          bullets: [
+            'Do not access, change or delete other people’s data. Stop as soon as you have proof of the issue.',
+            'No denial-of-service testing, spam or social engineering.',
+            'Do not disclose the issue before it is fixed or before 90 days have passed since your report, whichever comes first.',
+          ],
+        },
+        {
+          heading: 'Scope',
+          paragraphs: [
+            'This policy covers ampliasolutions.pt and Responder Já (responderja.pt). Issues in third-party services we use (for example Vercel, Google or Resend) should be reported directly to those companies.',
+          ],
+        },
+        {
+          heading: 'How this website handles data',
+          bullets: [
+            'Hosted on Vercel. This website’s server functions run in the Frankfurt region (Germany).',
+            'The AI assistant uses Google Gemini through Google Cloud Vertex AI. Each question and its answer are emailed to the Amplia team.',
+            'Contact and waiting-list forms are delivered by email through Resend.',
+            'Visit statistics (Vercel Web Analytics) are only enabled with your consent.',
+            'The connection is always encrypted (HTTPS with HSTS). The site cannot be embedded in other websites and only loads content from authorised sources.',
+            'Forms limit the number of submissions and only accept requests made from this website.',
+          ],
+          paragraphs: ['The full list of processors is in the Privacy Policy.'],
+        },
+        {
+          heading: 'Personal data incidents',
+          paragraphs: [
+            'If an incident affects personal data, we notify the Portuguese data protection authority (CNPD) within 72 hours whenever the GDPR requires it, and we inform the people affected when the risk to them is high.',
+          ],
+        },
+        {
+          heading: 'Product security updates',
+          paragraphs: [
+            'The products available today run online (Responder Já) or are services delivered by our team (Avrio). There is no software to install: we apply fixes ourselves, with no action needed from customers.',
+          ],
+        },
+        {
+          heading: 'Security notices',
+          paragraphs: ['We have not published any security notices yet. When we fix an issue that affects customers, the notice will appear here.'],
+        },
+        {
+          heading: 'Contacts',
+          bullets: [
+            'Security issues: seguranca@ampliasolutions.pt',
+            'Personal data and privacy: privacidade@ampliasolutions.pt',
+            'Everything else: geral@ampliasolutions.pt',
+          ],
+          paragraphs: ['Last updated: 21 December 2026.'],
+        },
+      ],
+    },
     cookieBanner: {
       textBeforePrivacyLink:
         'We use cookies to improve your experience as a user. You can accept all cookies or customize your settings to change your preferences. Learn more in our ',
@@ -701,6 +848,79 @@ export const legalTranslations: Record<AppLanguage, LegalContent> = {
           paragraphs: [
             'El banner aparece en la primera visita cuando aún no hay una preferencia guardada. Puede cambiar sus elecciones en cualquier momento con el botón «Configurar» del banner (cuando esté visible) o borrando los datos del sitio en el navegador.',
           ],
+        },
+      ],
+    },
+    security: {
+      title: 'Seguridad',
+      sections: [
+        {
+          heading: 'Cómo informar de un fallo de seguridad',
+          paragraphs: [
+            'Si ha encontrado una vulnerabilidad en este sitio o en un producto de Amplia, escriba a seguranca@ampliasolutions.pt.',
+            'Indique la dirección o la funcionalidad afectada, los pasos para reproducir el fallo y el impacto que ha observado. No incluya datos personales de otras personas a los que haya tenido acceso.',
+          ],
+          link: { label: 'security.txt', href: '/.well-known/security.txt' },
+        },
+        {
+          heading: 'Qué hacemos después',
+          bullets: [
+            'Confirmamos la recepción en 3 días hábiles.',
+            'Le mantenemos informado hasta que el fallo esté corregido.',
+            'No emprendemos acciones judiciales contra quien informe de buena fe y respete las reglas siguientes.',
+            'Si lo desea, citamos su nombre cuando publiquemos el aviso de la corrección.',
+          ],
+        },
+        {
+          heading: 'Reglas para las pruebas',
+          bullets: [
+            'No acceda, modifique ni borre datos de otras personas. Pare en cuanto tenga prueba del fallo.',
+            'No haga pruebas de denegación de servicio, envío de spam ni ingeniería social.',
+            'No divulgue el fallo antes de que esté corregido o de que pasen 90 días desde su aviso, lo que ocurra primero.',
+          ],
+        },
+        {
+          heading: 'Ámbito',
+          paragraphs: [
+            'Esta política cubre ampliasolutions.pt y Responder Já (responderja.pt). Los fallos en servicios de terceros que usamos (por ejemplo, Vercel, Google o Resend) deben comunicarse directamente a esas empresas.',
+          ],
+        },
+        {
+          heading: 'Cómo trata los datos este sitio',
+          bullets: [
+            'Alojamiento en Vercel. Las funciones del servidor de este sitio se ejecutan en la región de Fráncfort (Alemania).',
+            'El asistente de IA usa Google Gemini, a través de Vertex AI de Google Cloud. Cada pregunta y su respuesta se envían por correo al equipo de Amplia.',
+            'Los formularios de contacto y de lista de espera se envían por correo a través de Resend.',
+            'Las estadísticas de visitas (Vercel Web Analytics) solo se activan con su consentimiento.',
+            'La conexión siempre está cifrada (HTTPS con HSTS). El sitio no puede insertarse en otros sitios y solo carga contenidos de orígenes autorizados.',
+            'Los formularios limitan el número de envíos y solo aceptan peticiones hechas desde este sitio.',
+          ],
+          paragraphs: ['La lista completa de encargados del tratamiento está en la Política de Privacidad.'],
+        },
+        {
+          heading: 'Incidentes con datos personales',
+          paragraphs: [
+            'Si un incidente afecta a datos personales, lo notificamos a la autoridad portuguesa de protección de datos (CNPD) en un plazo de 72 horas siempre que el RGPD lo exija e informamos a las personas afectadas cuando el riesgo para ellas sea alto.',
+          ],
+        },
+        {
+          heading: 'Actualizaciones de seguridad de los productos',
+          paragraphs: [
+            'Los productos disponibles hoy funcionan en línea (Responder Já) o son servicios prestados por el equipo (Avrio). No hay software que instalar: aplicamos las correcciones nosotros, sin que el cliente tenga que hacer nada.',
+          ],
+        },
+        {
+          heading: 'Avisos de seguridad',
+          paragraphs: ['Todavía no hemos publicado avisos de seguridad. Cuando corrijamos un fallo que afecte a clientes, el aviso aparecerá en esta sección.'],
+        },
+        {
+          heading: 'Contactos',
+          bullets: [
+            'Fallos de seguridad: seguranca@ampliasolutions.pt',
+            'Datos personales y privacidad: privacidade@ampliasolutions.pt',
+            'Otros asuntos: geral@ampliasolutions.pt',
+          ],
+          paragraphs: ['Última actualización: 21 de diciembre de 2026.'],
         },
       ],
     },

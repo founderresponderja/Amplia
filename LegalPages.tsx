@@ -8,7 +8,7 @@ import { detectAppLanguage, persistAppLanguage, readAppLanguage } from './langua
 import { legalTranslations } from './legalTranslations';
 import { Language } from './types';
 
-type LegalPageKey = 'privacy' | 'terms' | 'cookies';
+type LegalPageKey = 'privacy' | 'terms' | 'cookies' | 'security';
 
 type LegalLayoutProps = {
   pageKey: LegalPageKey;
@@ -129,4 +129,8 @@ export function TermsPage() {
 
 export function CookiesPage() {
   return <LegalLayout pageKey="cookies" />;
+}
+
+export function SecurityPage() {
+  return <LegalLayout pageKey="security" />;
 }
