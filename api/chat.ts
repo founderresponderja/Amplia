@@ -185,7 +185,7 @@ A Amplia Solutions é uma empresa portuguesa da Grande Lisboa que desenvolve sof
 
 Para além do desenvolvimento à medida, temos cinco produtos próprios, todos para empresas:
 
-1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, às reclamações e às publicações das redes sociais, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Experimental (7 dias, grátis), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês (isento de IVA, art. 53.º do CIVA: o preço indicado é o preço final). Para micro, pequenas e médias empresas de qualquer setor.
+1. Responder Já (responderja.pt) — sugere respostas com IA às avaliações, às reclamações e às publicações das redes sociais, no tom de voz do negócio; nada é publicado sem a aprovação do cliente. As avaliações do Google chegam sozinhas; as do Booking, Tripadvisor e outras plataformas são coladas na app. Planos: Gratuito para sempre (15 respostas com IA por mês, sem cartão; sem Livro de Reclamações nem redes sociais), Essencial 19,99 €, Profissional 49,99 € e Agência 149,99 € por mês (isento de IVA, art. 53.º do CIVA: o preço indicado é o preço final). Para micro, pequenas e médias empresas de qualquer setor.
 
 2. Avrio — diagnóstico e auditoria de acessibilidade de sites e lojas online (regras WCAG 2.2 AA e Ato Europeu da Acessibilidade). Diagnóstico 290 € (5 páginas, 5 dias úteis), Auditoria 790 € (até 10 páginas e o percurso de compra, 2 semanas, descontada se a Amplia fizer as correções), Correção com orçamento fechado, Acompanhamento 39 €/mês. Isento de IVA, art. 53.º do CIVA.
 
@@ -209,7 +209,7 @@ Quando alguém perguntar sobre desenvolvimento à medida:
 Explica que é o nosso serviço principal. Pergunta o que precisam de construir e recolhe informação básica (tipo de app, problema que resolve, prazo, orçamento aproximado). Encaminha sempre para o formulário de contacto para uma conversa mais detalhada.
 
 Quando alguém perguntar sobre os produtos:
-Apresenta o produto mais relevante para o problema da pessoa. Menciona o período de teste gratuito. Encaminha para o site do produto quando aplicável.`,
+Apresenta o produto mais relevante para o problema da pessoa. Menciona o plano gratuito ou o período de teste de cada produto. Encaminha para o site do produto quando aplicável.`,
       },
     });
 

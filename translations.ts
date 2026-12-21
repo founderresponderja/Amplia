@@ -153,7 +153,7 @@ export const translations = {
           url: '/produtos/responder-ja',
           pricingTitle: 'Planos',
           pricingPlans: [
-            { name: 'Experimental', price: '0 €', period: '', features: ['7 dias, sem cartão', '10 respostas com IA'] },
+            { name: 'Gratuito', price: '0 €', period: 'para sempre', features: ['15 respostas com IA por mês', 'Sem cartão', 'Sem Livro de Reclamações nem redes sociais'] },
             { name: 'Plano Essencial', price: '19,99 €', period: '/mês (isento de IVA)', features: ['50 respostas com IA por mês', '1 negócio ligado ao Google', '1 utilizador'] },
             { name: 'Plano Profissional', price: '49,99 €', period: '/mês (isento de IVA)', features: ['150 respostas com IA por mês', 'Análises avançadas', 'Suporte prioritário'] },
             { name: 'Plano Agência', price: '149,99 €', period: '/mês (isento de IVA)', features: ['500 respostas com IA por mês', 'Até 5 clientes geridos', '5 utilizadores'] },
@@ -432,7 +432,7 @@ export const translations = {
           url: '/produtos/responder-ja',
           pricingTitle: 'Plans',
           pricingPlans: [
-            { name: 'Trial', price: '€0', period: '', features: ['7 days, no card', '10 AI replies'] },
+            { name: 'Free', price: '€0', period: 'forever', features: ['15 AI replies per month', 'No card', 'No Complaints Book or social media'] },
             { name: 'Essential Plan', price: '€19.99', period: '/month (VAT exempt)', features: ['50 AI replies a month', '1 business connected to Google', '1 user'] },
             { name: 'Professional Plan', price: '€49.99', period: '/month (VAT exempt)', features: ['150 AI replies a month', 'Advanced analytics', 'Priority support'] },
             { name: 'Agency Plan', price: '€149.99', period: '/month (VAT exempt)', features: ['500 AI replies a month', 'Up to 5 managed clients', '5 users'] },
@@ -711,7 +711,7 @@ export const translations = {
           url: '/produtos/responder-ja',
           pricingTitle: 'Planes',
           pricingPlans: [
-            { name: 'Experimental', price: '0 €', period: '', features: ['7 días, sin tarjeta', '10 respuestas con IA'] },
+            { name: 'Gratis', price: '0 €', period: 'para siempre', features: ['15 respuestas con IA al mes', 'Sin tarjeta', 'Sin Libro de Reclamaciones ni redes sociales'] },
             { name: 'Plan Esencial', price: '19,99 €', period: '/mes (exento de IVA)', features: ['50 respuestas con IA al mes', '1 negocio conectado a Google', '1 usuario'] },
             { name: 'Plan Profesional', price: '49,99 €', period: '/mes (exento de IVA)', features: ['150 respuestas con IA al mes', 'Análisis avanzados', 'Soporte prioritario'] },
             { name: 'Plan Agencia', price: '149,99 €', period: '/mes (exento de IVA)', features: ['500 respuestas con IA al mes', 'Hasta 5 clientes gestionados', '5 usuarios'] },
