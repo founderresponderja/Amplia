@@ -25,3 +25,4 @@
 | 2026-12-16 | imagem | Livro de Reclamações: 4 passos dentro dos 15 dias úteis (guia prático; reclamações; DL 156/2005 na redação do DL 74/2017) | https://www.linkedin.com/feed/update/urn:li:share:7538991508646121473/ |
 | 2026-12-17 | partilha | Descoberta por IA: assistentes recomendam empresas com dados e avaliações coerentes; rever nome, morada, telefone, horário e serviços em todos os sítios (7 tendências PME 2027 da Páginas Amarelas, via Executive Digest) | https://www.linkedin.com/feed/update/urn:li:share:7539323792230187008/ |
 | 2026-12-17 | instagram · reel · humor (reel de teste) | «Com contribuinte?»: diálogo ao balcão em dezembro, com música de Natal | https://www.instagram.com/reel/DhEA30Wg0-u/ |
+| 2026-12-22 | partilha | Parceria CIP e NOVA IMS: inteligência artificial e formação das equipas nas PME (via PME Magazine) | https://www.linkedin.com/feed/update/urn:li:share:7541157576776790016/ |
