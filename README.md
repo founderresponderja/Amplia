@@ -28,7 +28,7 @@ Pré-requisitos:
 1. Instalar dependências:
 
 ```bash
-npm install
+npm ci
 ```
 
 2. Criar ficheiro de ambiente local a partir do exemplo:

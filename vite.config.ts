@@ -6,7 +6,7 @@ export default defineConfig(() => {
     return {
       server: {
         port: 3000,
-        host: '0.0.0.0',
+        host: 'localhost', // só neste computador: o servidor de desenvolvimento não é para a rede
       },
       plugins: [react()],
       resolve: {

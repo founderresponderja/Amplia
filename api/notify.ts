@@ -1,7 +1,10 @@
 ﻿import { assertSameOrigin } from './lib/origin.js';
-import { parseJsonBody } from './lib/parse-body.js';
+import { checkRateLimit, getClientIp, parseJsonBodyWithLimit } from './lib/request-security.js';
 import { sendProductNotifyEmail } from './lib/resend-mail.js';
 
+const NOTIFY_BODY_LIMIT_BYTES = 4 * 1024;
+const NOTIFY_RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
+const NOTIFY_RATE_LIMIT_MAX_REQUESTS = 5;
 const ALLOWED_KEYS = new Set(['homestudio', 'avrio', 'relvo', 'fuso']);
 
 function sanitizeText(value: string, max: number) {
@@ -19,7 +22,24 @@ export default async function handler(req: { method?: string; body?: unknown; he
     return;
   }
 
-  const body = parseJsonBody(req.body);
+  // Cada pedido envia um email: sem limite, um programa enchia a caixa de correio e gastava os envios do dia.
+  const rate = checkRateLimit({
+    key: `notify:${getClientIp(req)}`,
+    limit: NOTIFY_RATE_LIMIT_MAX_REQUESTS,
+    windowMs: NOTIFY_RATE_LIMIT_WINDOW_MS,
+  });
+  if (!rate.allowed) {
+    res.setHeader('Retry-After', String(rate.retryAfterSec));
+    res.status(429).json({ error: 'rate_limited' });
+    return;
+  }
+
+  const parsedBody = parseJsonBodyWithLimit(req.body, NOTIFY_BODY_LIMIT_BYTES);
+  if (!parsedBody.ok) {
+    res.status(parsedBody.code === 'body_too_large' ? 413 : 400).json({ error: 'Invalid payload' });
+    return;
+  }
+  const body = parsedBody.body;
   const subscriberEmail = sanitizeText(String(body.email || ''), 160);
   const productKey = sanitizeText(String(body.productKey || body.product || ''), 64);
   const productName = sanitizeText(String(body.productName || ''), 160);
