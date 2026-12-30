@@ -16,6 +16,7 @@ const CHAT_RATE_LIMIT_MAX_REQUESTS = 10;
 const CHAT_TOTAL_WINDOW_MS = 60 * 60 * 1000;
 const CHAT_TOTAL_MAX_REQUESTS = 120;
 const CHAT_LOG_MAX_EMAILS = 20;
+const CHAT_LOG_WINDOW_MS = 24 * 60 * 60 * 1000;
 
 // Frankfurt (EU) by default. Do not use europe-west2: it is London, outside the EU.
 const DEFAULT_VERTEX_LOCATION = 'europe-west3';
@@ -99,12 +100,11 @@ export default async function handler(req: any, res: any) {
   }
 
   const clientIp = getClientIp(req);
-  const own = checkRateLimit({
+  const limit = checkRateLimit({
     key: `chat:${clientIp}`,
     limit: CHAT_RATE_LIMIT_MAX_REQUESTS,
     windowMs: CHAT_RATE_LIMIT_WINDOW_MS,
   });
-  const limit = own.allowed ? checkTotalLimit('chat', CHAT_TOTAL_MAX_REQUESTS, CHAT_TOTAL_WINDOW_MS) : own;
   if (!limit.allowed) {
     res.setHeader('Retry-After', String(limit.retryAfterSec));
     res.status(429).json({ error: 'Too many requests' });
@@ -116,6 +116,14 @@ export default async function handler(req: any, res: any) {
 
   if (!message || message.length < 2) {
     res.status(400).json({ error: 'Message is required' });
+    return;
+  }
+
+  // Só os pedidos que iam mesmo sair contam para o teto de todos: os inválidos não fecham a porta a ninguém.
+  const total = checkTotalLimit('chat', CHAT_TOTAL_MAX_REQUESTS, CHAT_TOTAL_WINDOW_MS);
+  if (!total.allowed) {
+    res.setHeader('Retry-After', String(total.retryAfterSec));
+    res.status(429).json({ error: 'Too many requests' });
     return;
   }
 
@@ -212,7 +220,7 @@ Apresenta o produto mais relevante para o problema da pessoa. Menciona o plano g
       typeof parsed.text === 'string' ? parsed.text : 'Ocorreu um erro ao gerar resposta.';
 
     // Avoid storing full conversation content in logs/email by default.
-    if (checkTotalLimit('chat-log', CHAT_LOG_MAX_EMAILS, CHAT_TOTAL_WINDOW_MS).allowed) {
+    if (checkTotalLimit('chat-log', CHAT_LOG_MAX_EMAILS, CHAT_LOG_WINDOW_MS).allowed) {
       void sendChatbotLogEmail({
         userMessage: `[len:${message.length}] ${buildPreview(message, 240)}`,
         assistantReply: `[len:${replyText.length}] ${buildPreview(replyText, 240)}`,

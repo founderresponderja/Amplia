@@ -5,7 +5,8 @@ import { sendProductNotifyEmail } from './lib/resend-mail.js';
 const NOTIFY_BODY_LIMIT_BYTES = 4 * 1024;
 const NOTIFY_RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const NOTIFY_RATE_LIMIT_MAX_REQUESTS = 5;
-// Todos os visitantes juntos, no mesmo prazo.
+// Todos os visitantes juntos, por dia: a conta de email envia 100 e o formulário de contacto precisa deles.
+const NOTIFY_TOTAL_WINDOW_MS = 24 * 60 * 60 * 1000;
 const NOTIFY_TOTAL_MAX_REQUESTS = 25;
 // O nome vem daqui e não do pedido: quem chama a rota não escolhe o que aparece no email da equipa.
 const PRODUCTS: Record<string, string> = { homestudio: 'Home Studio', avrio: 'Avrio', relvo: 'Relvo', fuso: 'Fuso' };
@@ -26,12 +27,11 @@ export default async function handler(req: { method?: string; body?: unknown; he
   }
 
   // Cada pedido envia um email: sem limite, um programa enchia a caixa de correio e gastava os envios do dia.
-  const own = checkRateLimit({
+  const rate = checkRateLimit({
     key: `notify:${getClientIp(req)}`,
     limit: NOTIFY_RATE_LIMIT_MAX_REQUESTS,
     windowMs: NOTIFY_RATE_LIMIT_WINDOW_MS,
   });
-  const rate = own.allowed ? checkTotalLimit('notify', NOTIFY_TOTAL_MAX_REQUESTS, NOTIFY_RATE_LIMIT_WINDOW_MS) : own;
   if (!rate.allowed) {
     res.setHeader('Retry-After', String(rate.retryAfterSec));
     res.status(429).json({ error: 'rate_limited' });
@@ -51,6 +51,14 @@ export default async function handler(req: { method?: string; body?: unknown; he
 
   if (!emailRegex.test(subscriberEmail) || !productName) {
     res.status(400).json({ error: 'Invalid payload' });
+    return;
+  }
+
+  // Só os pedidos que iam mesmo sair contam para o teto de todos: os inválidos não fecham a porta a ninguém.
+  const total = checkTotalLimit('notify', NOTIFY_TOTAL_MAX_REQUESTS, NOTIFY_TOTAL_WINDOW_MS);
+  if (!total.allowed) {
+    res.setHeader('Retry-After', String(total.retryAfterSec));
+    res.status(429).json({ error: 'rate_limited' });
     return;
   }
 

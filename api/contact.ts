@@ -36,12 +36,11 @@ export default async function handler(req: { method?: string; body?: unknown; he
     return;
   }
 
-  const own = checkRateLimit({
+  const rate = checkRateLimit({
     key: `contact:${getClientIp(req)}`,
     limit: CONTACT_RATE_LIMIT_MAX_REQUESTS,
     windowMs: CONTACT_RATE_LIMIT_WINDOW_MS,
   });
-  const rate = own.allowed ? checkTotalLimit('contact', CONTACT_TOTAL_MAX_REQUESTS, CONTACT_RATE_LIMIT_WINDOW_MS) : own;
   if (!rate.allowed) {
     res.setHeader('Retry-After', String(rate.retryAfterSec));
     res.status(429).json({ error: 'rate_limited' });
@@ -76,6 +75,14 @@ export default async function handler(req: { method?: string; body?: unknown; he
   if (invalid) {
     console.warn('[api/contact] Invalid payload:', invalid);
     res.status(400).json({ error: invalid });
+    return;
+  }
+
+  // Só os pedidos que iam mesmo sair contam para o teto de todos: os inválidos não fecham a porta a ninguém.
+  const total = checkTotalLimit('contact', CONTACT_TOTAL_MAX_REQUESTS, CONTACT_RATE_LIMIT_WINDOW_MS);
+  if (!total.allowed) {
+    res.setHeader('Retry-After', String(total.retryAfterSec));
+    res.status(429).json({ error: 'rate_limited' });
     return;
   }
 
