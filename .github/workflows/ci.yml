@@ -1,0 +1,40 @@
+# Verifica cada alteração antes de ir para o ar: vulnerabilidades conhecidas, tipos e compilação das páginas.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    name: Vulnerabilidades, tipos e compilação
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # As ações estão presas ao código exato: uma versão adulterada não entra sozinha.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      # A norma de segurança da Amplia, também sobre as páginas publicadas e o histórico do Git.
+      - run: npm run seguranca -- --historico
+      - name: Lista de bibliotecas desta versão
+        run: npm run --silent sbom > amplia.cdx.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: Amplia-CycloneDX-${{ github.sha }}
+          path: amplia.cdx.json
+          if-no-files-found: error

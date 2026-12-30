@@ -55,7 +55,8 @@ export const Contact: React.FC<ContactProps> = ({ content }) => {
       return;
     }
 
-    const payload = { name, company, email, message };
+    // Campo escondido: uma pessoa não o vê, um programa costuma preenchê-lo.
+    const payload = { name, company, email, message, _honey: String(formData.get('_honey') || '') };
     const endpoint =
       contactEndpoint.startsWith('http') || contactEndpoint.startsWith('//')
         ? contactEndpoint

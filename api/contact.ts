@@ -1,10 +1,12 @@
 ﻿import { assertSameOrigin } from './lib/origin.js';
-import { checkRateLimit, getClientIp, parseJsonBodyWithLimit } from './lib/request-security.js';
+import { checkRateLimit, checkTotalLimit, getClientIp, parseJsonBodyWithLimit } from './lib/request-security.js';
 import { sendContactEmail } from './lib/resend-mail.js';
 
 const CONTACT_BODY_LIMIT_BYTES = 12 * 1024;
 const CONTACT_RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000;
 const CONTACT_RATE_LIMIT_MAX_REQUESTS = 5;
+// Todos os visitantes juntos, no mesmo prazo.
+const CONTACT_TOTAL_MAX_REQUESTS = 25;
 
 function sanitizeText(value: string, max: number) {
   return value.replace(/[\u0000-\u001F\u007F]/g, '').trim().slice(0, max);
@@ -56,6 +58,11 @@ export default async function handler(req: { method?: string; body?: unknown; he
   }
 
   const body = parsedBody.body;
+  // Foi um programa a preencher o campo escondido: diz-se que sim e não se envia nada.
+  if (body._honey) {
+    res.status(200).json({ success: true });
+    return;
+  }
   const name = sanitizeText(String(body.name || ''), 120);
   const company = sanitizeText(String(body.company || ''), 120);
   const email = normalizeEmail(String(body.email || ''));
@@ -68,6 +75,14 @@ export default async function handler(req: { method?: string; body?: unknown; he
   if (invalid) {
     console.warn('[api/contact] Invalid payload:', invalid);
     res.status(400).json({ error: invalid });
+    return;
+  }
+
+  // Só os pedidos que iam mesmo sair contam para o teto de todos: os inválidos não fecham a porta a ninguém.
+  const total = checkTotalLimit('contact', CONTACT_TOTAL_MAX_REQUESTS, CONTACT_RATE_LIMIT_WINDOW_MS);
+  if (!total.allowed) {
+    res.setHeader('Retry-After', String(total.retryAfterSec));
+    res.status(429).json({ error: 'rate_limited' });
     return;
   }
 
