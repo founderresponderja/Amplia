@@ -1,4 +1,4 @@
-/** Same-origin check as api/chat.ts (Vercel www vs apex). */
+/** Só o próprio site pode chamar estas rotas (www e sem www contam como o mesmo). */
 
 export function canonicalHost(host: string): string {
   return host.split(':')[0].toLowerCase().replace(/^www\./, '');
@@ -26,8 +26,7 @@ export function assertSameOrigin(req: {
   const origin = String(req.headers?.origin || '');
   const host = String(req.headers?.host || '');
   const forwardedHost = String(req.headers?.['x-forwarded-host'] || '');
-  if (origin && (host || forwardedHost) && !isAllowedOrigin(origin, host, forwardedHost)) {
-    return false;
-  }
-  return true;
+  // Os navegadores mandam sempre a origem num POST. Sem ela, é um programa a chamar a rota diretamente.
+  if (!origin || !(host || forwardedHost)) return false;
+  return isAllowedOrigin(origin, host, forwardedHost);
 }

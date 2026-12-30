@@ -88,6 +88,14 @@ export function getClientIp(req: { headers?: Record<string, string | string[] | 
   return ip.replace(/[^0-9a-fA-F:.,]/g, '').slice(0, 64) || 'unknown';
 }
 
+/**
+ * Teto para todos os visitantes juntos, além do limite de cada um. Trava quem muda de endereço a cada pedido.
+ * Conta em cada servidor à parte: o teto comum a todos os servidores fica na firewall da Vercel (norma, F18).
+ */
+export function checkTotalLimit(route: string, limit: number, windowMs: number): RateLimitResult {
+  return checkRateLimit({ key: `total:${route}`, limit, windowMs });
+}
+
 export function checkRateLimit(options: RateLimitOptions): RateLimitResult {
   const { key, limit, windowMs } = options;
   const now = Date.now();
