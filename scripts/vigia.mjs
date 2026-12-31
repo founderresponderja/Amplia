@@ -2,7 +2,10 @@
 /**
  * Vigia de bibliotecas: falhas novas (CVE) no que os produtos da Amplia usam. Só lê, nunca instala nem corre código deles.
  *
- *   node scripts/vigia.mjs [--horas 26] [--conhecidas ids.txt] [--json saida.json] pasta [pasta...]
+ *   node scripts/vigia.mjs [--horas 26] [--conhecidas vistas.md] [--json saida.json] pasta [pasta...]
+ *
+ * Em vistas.md, os números debaixo de «### produto» não voltam a dar aviso nesse produto, e só nesse: a mesma falha pode
+ * estar tratada num e por tratar noutro. O nome do produto é o do repositório («amplia», «responderj-/mobile»).
  *
  * Duas fontes, porque nenhuma chega sozinha:
  *  1. npm audit e pnpm audit (base da GitHub), sobre os ficheiros de bloqueio;
@@ -12,7 +15,7 @@
  */
 import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { basename, join, resolve } from 'node:path'
+import { basename, join, relative, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 
 const CVE = 'https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/deltaLog.json'
@@ -70,6 +73,19 @@ export function instaladas(pasta) {
   return m
 }
 
+// ---------- o que já foi visto ----------
+const NUMERO = /CVE-\d+-\d+|GHSA(-\w{4}){3}/g
+/** «produto número» de cada falha já vista. Um número fora de uma secção «### produto» não cala nada. */
+export function lerVistas(texto) {
+  const vistas = new Set()
+  let produto = null
+  for (const linha of texto.split('\n')) {
+    if (/^#/.test(linha)) produto = /^###\s+(\S+)/.exec(linha)?.[1].toLowerCase() ?? null
+    else if (produto) for (const [n] of linha.matchAll(NUMERO)) vistas.add(`${produto} ${n}`)
+  }
+  return vistas
+}
+
 // ---------- 1. audit ----------
 const correr = (cmd, args, cwd) => {
   try { return execFileSync(cmd, args, { cwd, encoding: 'utf8', maxBuffer: 256e6, stdio: ['ignore', 'pipe', 'pipe'] }) } catch (e) { if (e.stdout) return e.stdout; throw e }
@@ -79,6 +95,14 @@ export function lerAudit(json) {
   if (json.error) throw new Error(json.error.summary || json.error.message || JSON.stringify(json.error))
   if (json.advisories) return Object.values(json.advisories).map((a) => ({ id: a.github_advisory_id || a.url.split('/').at(-1), cves: a.cves ?? [], biblioteca: a.module_name, gravidade: a.severity, afetadas: a.vulnerable_versions, titulo: a.title }))
   return Object.values(json.vulnerabilities ?? {}).flatMap((v) => v.via.filter((x) => typeof x === 'object').map((x) => ({ id: x.url.split('/').at(-1), cves: [], biblioteca: x.name, gravidade: x.severity, afetadas: x.range, titulo: x.title })))
+}
+/** O nome do repositório, que não muda com a pasta para onde foi copiado. */
+function nomeDe(pasta) {
+  const git = (...a) => execFileSync('git', ['-C', pasta, ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim()
+  try {
+    const dentro = relative(git('rev-parse', '--show-toplevel'), pasta)
+    return [basename(git('remote', 'get-url', 'origin'), '.git'), dentro].filter(Boolean).join('/').toLowerCase()
+  } catch { return basename(pasta).toLowerCase() }
 }
 function audit(pasta) {
   const pnpm = existsSync(join(pasta, 'pnpm-lock.yaml'))
@@ -136,13 +160,13 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const arg = process.argv.slice(2)
   const valor = (n) => { const i = arg.indexOf(n); return i < 0 ? null : arg.splice(i, 2)[1] }
   const horas = Number(valor('--horas') ?? 26), conhecidasEm = valor('--conhecidas'), json = valor('--json')
-  const conhecidas = new Set(conhecidasEm && existsSync(conhecidasEm) ? readFileSync(conhecidasEm, 'utf8').match(/CVE-\d+-\d+|GHSA(-\w{4}){3}/g) : [])
+  const vistas = conhecidasEm ? lerVistas(readFileSync(conhecidasEm, 'utf8')) : new Set()
   if (!arg.length) { console.error('Falta indicar as pastas.'); process.exit(2) }
 
   const avisos = [], tudo = [], porNome = new Map()
   const registar = (produto, nome, versoes) => porNome.set(nome.toLowerCase(), [...(porNome.get(nome.toLowerCase()) ?? []), { produto, nome, versoes }])
   for (const pasta of arg.map((p) => resolve(p))) {
-    const produto = existsSync(join(pasta, '.git')) ? basename(pasta) : `${basename(resolve(pasta, '..'))}/${basename(pasta)}`
+    const produto = nomeDe(pasta)
     const m = instaladas(pasta)
     for (const [nome, versoes] of m) registar(produto, nome, versoes)
     if (!existsSync(join(pasta, 'package-lock.json')) && !existsSync(join(pasta, 'pnpm-lock.yaml'))) { avisos.push(`${produto}: sem ficheiro de bloqueio, não se sabe que versões usa`); continue }
@@ -161,7 +185,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   } catch (e) { avisos.push(`lista de CVE não respondeu (${e.message})`) }
   try { const k = new Set((await obter(CISA)).vulnerabilities.map((v) => v.cveID)); for (const t of tudo) t.explorada = t.cves.some((c) => k.has(c)) } catch (e) { avisos.push(`lista da CISA não respondeu (${e.message})`) }
 
-  const novas = tudo.filter((t) => ![t.id, ...t.cves].some((i) => conhecidas.has(i)))
+  const novas = tudo.filter((t) => ![t.id, ...t.cves].some((i) => vistas.has(`${t.produto} ${i}`)))
     .sort((a, b) => Number(b.explorada ?? 0) - Number(a.explorada ?? 0) || Number(b.certa) - Number(a.certa) || Number(b.producao ?? 0) - Number(a.producao ?? 0) || ORDEM.indexOf(a.gravidade) - ORDEM.indexOf(b.gravidade))
   console.log(`${porNome.size} bibliotecas e ferramentas, ${vistos} CVE novas ou mudadas em ${horas} h, ${novas.length} por tratar, ${tudo.length - novas.length} já conhecidas`)
   for (const a of avisos) console.log(`AVISO  ${a}`)

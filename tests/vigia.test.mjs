@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { afetada, comparar, cruzar, instaladas, lerAudit } from '../scripts/vigia.mjs'
+import { afetada, comparar, cruzar, instaladas, lerAudit, lerVistas } from '../scripts/vigia.mjs'
 
 const nossas = (nome, ...versoes) => new Map([[nome.toLowerCase(), [{ produto: 'site', nome, versoes: new Set(versoes) }]]])
 const registo = (affected) => ({ containers: { cna: { affected: [affected] } } })
@@ -56,4 +56,9 @@ test('junta as respostas do npm e do pnpm, e um erro do registo não passa por �
   assert.deepEqual(npm.map((f) => [f.id, f.biblioteca]), [['GHSA-aaaa-bbbb-cccc', 'ws']])
   assert.deepEqual(pnpm.map((f) => [f.id, f.biblioteca, f.cves]), [['GHSA-aaaa-bbbb-cccc', 'ws', ['CVE-2026-1']]])
   assert.throws(() => lerAudit({ error: { summary: 'registo em baixo' } }), /registo em baixo/)
+})
+
+test('uma falha já vista num produto continua a dar aviso nos outros', () => {
+  const vistas = lerVistas('## Vistas\nGHSA-aaaa-aaaa-aaaa fora de um produto\n### ThePlayroom\nws: GHSA-bbbb-bbbb-bbbb CVE-2026-1\n## Histórico\nCVE-2026-2\n')
+  assert.deepEqual([...vistas], ['theplayroom GHSA-bbbb-bbbb-bbbb', 'theplayroom CVE-2026-1'])
 })
